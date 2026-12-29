@@ -1,0 +1,1263 @@
+{
+  "date": "2026-12-30",
+  "window": "한국 시간 12/29 08:00~12/30 08:00 우선, 보강 관측 12/30 08:41~08:44 KST. 부족한 트랙은 최근 7일 내 자료를 우선 보강. 발표일은 원문 현지 표기; 시각 미공개는 날짜만 표시.",
+  "audit": [
+    "원문 시스템·입력·병목·지표 일치 여부 재검토. 기술 가치에는 원문에서 확인한 범위만 기술했으며 개인적 적용 비유는 제외.",
+    "논문 3편의 전문 HTML에서 방법론·실험 표·한계 확인. 재실행 및 독립 재현은 아님. HN 점수 및 토론은 관측값.",
+    "공식 사이트 인덱스와 새 게시물 후보를 점검한 범위의 보고서. 접근 제한·동적 목록·발표일 미확인 자료는 미확인으로 표시하고 무리하게 개수를 채우지 않았다.",
+    "CCC 공식 CC BY 4.0 영상에서 여섯 발표 장면을 확인; 전체 영상·자막 전문은 확인하지 못했으며 공식 설명·실제 장면 기준으로 분석."
+  ],
+  "source_checks": [
+    {
+      "name": "openai.com/news/",
+      "url": "https://openai.com/news/",
+      "status": "뉴스 최신 visible 12/23. 관측창 신규 기술 게시물 미발견."
+    },
+    {
+      "name": "openai.com/research/",
+      "url": "https://openai.com/research/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "platform.openai.com/docs/changelog",
+      "url": "https://platform.openai.com/docs/changelog",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "developers.openai.com/codex/changelog/",
+      "url": "https://developers.openai.com/codex/changelog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news",
+      "status": "인덱스 최신 공지 12/21 및 뉴스 상단 확인. 신규 기술 원문 미발견."
+    },
+    {
+      "name": "www.anthropic.com/research",
+      "url": "https://www.anthropic.com/research",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.anthropic.com/engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "status": "공식 엔지니어링 인덱스 접근, Rust 글 11/25 확인."
+    },
+    {
+      "name": "platform.claude.com/docs/en/release-notes/overview",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "status.claude.com/",
+      "url": "https://status.claude.com/",
+      "status": "12/29 조회된 상태 이력: 당일 incident 없음. 12/27 건은 이전 날짜."
+    },
+    {
+      "name": "deepmind.google/blog/",
+      "url": "https://deepmind.google/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "research.google/blog/",
+      "url": "https://research.google/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "ai.google.dev/gemini-api/docs/changelog",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "blog.google/technology/ai/",
+      "url": "https://blog.google/technology/ai/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "developers.googleblog.com/",
+      "url": "https://developers.googleblog.com/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "x.ai/news",
+      "url": "https://x.ai/news",
+      "status": "직접 요청 403; 웹 수집으로 SpaceXSI 공식 뉴스 리디렉션 확인. Grok 4.7가 표시되고 12/29 신규 기술 게시 없음(표시 범위)."
+    },
+    {
+      "name": "docs.grok.com/developers/release-notes",
+      "url": "https://docs.grok.com/developers/release-notes",
+      "status": "공식 Release notes 최신 표시 12/14 Ramp limits; 관측 창 신규 없음."
+    },
+    {
+      "name": "github.com/xai-org",
+      "url": "https://github.com/xai-org",
+      "status": "공식 GitHub 공개 조직 목록 확인; 전체 하위 저장소 릴리스 전수 검증 안 됨."
+    },
+    {
+      "name": "status.x.ai/history",
+      "url": "https://status.x.ai/history",
+      "status": "직접 403; 웹 수집은 페이지 셸만 표시. incident 내역 미확인."
+    },
+    {
+      "name": "x.com/xai",
+      "url": "https://x.com/xai",
+      "status": "X 공개 본문 수집 실패; 직접 열람 불가. 신규 게시 여부 미확인."
+    },
+    {
+      "name": "x.com/grok",
+      "url": "https://x.com/grok",
+      "status": "X 공개 본문 수집 실패; 직접 열람 불가. 신규 게시 여부 미확인."
+    },
+    {
+      "name": "ai.meta.com/blog/",
+      "url": "https://ai.meta.com/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.microsoft.com/en-us/research/blog/",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "developer.nvidia.com/blog/",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "machinelearning.apple.com/",
+      "url": "https://machinelearning.apple.com/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "huggingface.co/blog",
+      "url": "https://huggingface.co/blog",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "github.com/deepseek-ai",
+      "url": "https://github.com/deepseek-ai",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "qwenlm.github.io/blog/",
+      "url": "https://qwenlm.github.io/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "thinkingmachines.ai/blog/",
+      "url": "https://thinkingmachines.ai/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "huggingface.co/papers",
+      "url": "https://huggingface.co/papers",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "arxiv.org/",
+      "url": "https://arxiv.org/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "openreview.net/",
+      "url": "https://openreview.net/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "proceedings.mlr.press/",
+      "url": "https://proceedings.mlr.press/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "aclanthology.org/",
+      "url": "https://aclanthology.org/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "proceedings.neurips.cc/",
+      "url": "https://proceedings.neurips.cc/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "openaccess.thecvf.com/",
+      "url": "https://openaccess.thecvf.com/",
+      "status": "HTTP 403 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "www.usenix.org/publications/proceedings",
+      "url": "https://www.usenix.org/publications/proceedings",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.vldb.org/pvldb/",
+      "url": "https://www.vldb.org/pvldb/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "blog.cloudflare.com/",
+      "url": "https://blog.cloudflare.com/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "netflixtechblog.com/",
+      "url": "https://netflixtechblog.com/",
+      "status": "HTTP 403 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "www.uber.com/blog/engineering/",
+      "url": "https://www.uber.com/blog/engineering/",
+      "status": "HTTP 406 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "engineering.fb.com/",
+      "url": "https://engineering.fb.com/",
+      "status": "12/28 Astryx 공식 본문 확인."
+    },
+    {
+      "name": "discord.com/category/engineering",
+      "url": "https://discord.com/category/engineering",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "aws.amazon.com/blogs/architecture/",
+      "url": "https://aws.amazon.com/blogs/architecture/",
+      "status": "HTTP 403 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "cloud.google.com/blog/",
+      "url": "https://cloud.google.com/blog/",
+      "status": "HTTP 403 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "github.blog/engineering/",
+      "url": "https://github.blog/engineering/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "stripe.com/blog",
+      "url": "https://stripe.com/blog",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "d2.naver.com/",
+      "url": "https://d2.naver.com/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "tech.kakao.com/",
+      "url": "https://tech.kakao.com/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "toss.tech/",
+      "url": "https://toss.tech/",
+      "status": "토스증권 공식 Capacity Engineering 본문 확인."
+    },
+    {
+      "name": "techblog.woowahan.com/",
+      "url": "https://techblog.woowahan.com/",
+      "status": "HTTP 403 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "news.ycombinator.com/",
+      "url": "https://news.ycombinator.com/",
+      "status": "HN 첫 페이지 및 일치 토론 확인, 일부 API 및 원문 웹 조회."
+    },
+    {
+      "name": "github.com/HackerNews/API",
+      "url": "https://github.com/HackerNews/API",
+      "status": "HN API 문서 및 일부 실제 item JSON 확인."
+    },
+    {
+      "name": "github.com/trending",
+      "url": "https://github.com/trending",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "news.hada.io/",
+      "url": "https://news.hada.io/",
+      "status": "HTTP 403 또는 본문 수집 실패; 미확인, 0건으로 간주하지 않음."
+    },
+    {
+      "name": "lobste.rs/",
+      "url": "https://lobste.rs/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.infoq.com/presentations/",
+      "url": "https://www.infoq.com/presentations/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.cncf.io/",
+      "url": "https://www.cncf.io/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.nvidia.com/en-us/on-demand/",
+      "url": "https://www.nvidia.com/en-us/on-demand/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "media.ccc.de/",
+      "url": "https://media.ccc.de/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.usenix.org/conferences",
+      "url": "https://www.usenix.org/conferences",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "neurips.cc/",
+      "url": "https://neurips.cc/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "iclr.cc/",
+      "url": "https://iclr.cc/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "icml.cc/",
+      "url": "https://icml.cc/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "developer.apple.com/videos/",
+      "url": "https://developer.apple.com/videos/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "learn.microsoft.com/en-us/shows/",
+      "url": "https://learn.microsoft.com/en-us/shows/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "artificialanalysis.ai/",
+      "url": "https://artificialanalysis.ai/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "www.swebench.com/",
+      "url": "https://www.swebench.com/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "mlcommons.org/",
+      "url": "https://mlcommons.org/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "blog.rust-lang.org/",
+      "url": "https://blog.rust-lang.org/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "go.dev/blog/",
+      "url": "https://go.dev/blog/",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "react.dev/blog",
+      "url": "https://react.dev/blog",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "arxiv.org/list/cs.AI/recent",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "12/29 공개 목록 확인, 3편 전문과 버전 확인."
+    },
+    {
+      "name": "arxiv.org/list/cs.LG/recent",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "arxiv.org/list/cs.CL/recent",
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "arxiv.org/list/cs.DC/recent",
+      "url": "https://arxiv.org/list/cs.DC/recent",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "arxiv.org/list/cs.OS/recent",
+      "url": "https://arxiv.org/list/cs.OS/recent",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "arxiv.org/list/cs.SE/recent",
+      "url": "https://arxiv.org/list/cs.SE/recent",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "media.ccc.de/c/40c3",
+      "url": "https://media.ccc.de/c/40c3",
+      "status": "40C3 12/29 공개 공식 프로그램 3건 및 영상 프레임 확인."
+    },
+    {
+      "name": "lobste.rs/hottest",
+      "url": "https://lobste.rs/hottest",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "news.ycombinator.com/front?day=2026-12-29",
+      "url": "https://news.ycombinator.com/front?day=2026-12-29",
+      "status": "공개 인덱스 HTTP 200; 최신 링크/텍스트 후보 확인 범위. 전체 하위 게시물·동적 데이터 완전성 미확인."
+    },
+    {
+      "name": "status.openai.com/history",
+      "url": "https://status.openai.com/history",
+      "status": "상태 이력 페이지 접근, 동적 상태/전체 세부 확인 제한."
+    },
+    {
+      "name": "www.reddit.com/r/MachineLearning/",
+      "url": "https://www.reddit.com/r/MachineLearning/",
+      "status": "HTTP 200이지만 본문 게시물 리스트 확인 불가 (접근 제한 페이지 가능)."
+    },
+    {
+      "name": "www.reddit.com/r/LocalLLaMA/",
+      "url": "https://www.reddit.com/r/LocalLLaMA/",
+      "status": "HTTP 200이지만 본문 게시물 리스트 확인 불가 (접근 제한 페이지 가능)."
+    },
+    {
+      "name": "www.reddit.com/r/rust/",
+      "url": "https://www.reddit.com/r/rust/",
+      "status": "HTTP 200이지만 본문 게시물 리스트 확인 불가 (접근 제한 페이지 가능)."
+    },
+    {
+      "name": "PaperCut 공식 보안 권고",
+      "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+      "status": "공식/연구자 원문 확인."
+    },
+    {
+      "name": "mailcow 릴리스",
+      "url": "https://mailcow.email/posts/2026/release-2026-12/",
+      "status": "공식/연구자 원문 확인."
+    },
+    {
+      "name": "Wakefield 연구자 공개",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "status": "공식/연구자 원문 확인."
+    },
+    {
+      "name": "oss-security",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "status": "공식/연구자 원문 확인."
+    }
+  ],
+  "groups": [
+    {
+      "id": "issues",
+      "label": "주요 이슈 · 필수 수집",
+      "note": "보안 공지와 실제 기술적 장애 중심. 공격 절차는 누락하고 방어 관점에서 분석.",
+      "items": [
+        [
+          "PaperCut NG/MF 보안 업데이트",
+          "공식 보안 공지",
+          "12/29 10:00 AEDT (08:00 KST)",
+          "26.0.8 / 25.0.15",
+          "인터넷 공개 인쇄 관리 서버를 대상으로 한 공격 보고에 따라 여러 취약점을 함께 수정했다.",
+          "인쇄 관리 서버의 서로 다른 인증·구성 경계를 각각 강화하고 이미 업데이트한 설치도 재검토해야 한다.",
+          [
+            [
+              "원문",
+              "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+            ]
+          ]
+        ],
+        [
+          "mailcow 2026-12b",
+          "공식 보안 공지",
+          "12/28 현지 날짜",
+          "2026-12b",
+          "기본 활성화된 SOGo 구성의 취약점이 메일함의 기밀성을 위협해 긴급 이미지 업데이트가 나왔다.",
+          "상류 라이브러리 릴리스가 지연될 때 통합 제품에서 검증된 수정 사항을 선반영해 실제 노출 시간을 줄이는 보안 유지보수 사례.",
+          [
+            [
+              "원문",
+              "https://mailcow.email/posts/2026/release-2026-12/"
+            ]
+          ]
+        ],
+        [
+          "glibc 지역 권한 취약점",
+          "연구자 공개",
+          "12/29 업데이트",
+          "HN 494점 · 173댓글",
+          "glibc의 번역·인코딩 처리와 특권 프로그램 문자열 해석 사이의 취약점이 연구자에 의해 발견됐다.",
+          "특권 실행 경로에서 환경 입력, 인코딩, 출력 형식의 신뢰 경계를 함께 검증해야 한다는 근거.",
+          [
+            [
+              "원문",
+              "https://wakefield.co/research/glibc-local-privilege-escalation"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51109070"
+            ]
+          ]
+        ],
+        [
+          "ConfusedTCP",
+          "연구자 공개",
+          "12/29",
+          "HN 120점 · 21댓글",
+          "IPv4/IPv6 호환 처리의 커널 메모리 안전성 문제를 연구자가 공개했다.",
+          "운영 커널 업데이트는 upstream 수정과 배포판 백포트의 상태를 구분해 관리해야 한다.",
+          [
+            [
+              "원문",
+              "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51109304"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "official",
+      "label": "글로벌 AI 연구소·기업 공식 발표",
+      "note": "공식 기술 업데이트 우선, 최근 7일 보강은 날짜 표시. Grok 공개 릴리스·뉴스·X·상태를 별도 확인.",
+      "items": [
+        [
+          "Google DeepMind · 암호 분석 보호장치",
+          "공식 기술 발표",
+          "12/27 · 최근 7일 보강",
+          "Carbon / Neon",
+          "Gemini Carbon과 Neon에 광범위하게 쓰이는 암호를 약화시키는 요청을 제한하기 위한 보호장치가 배포되기 시작했다.",
+          "모델의 보안 평가에서 공격적 암호 분석 제한과 정상 방어 요청 성공률을 별도 측정할 필요가 있음을 보여준다.",
+          [
+            [
+              "원문",
+              "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "papers",
+      "label": "AI·컴퓨터과학 최신 논문",
+      "note": "전문 확인한 사전공개 연구. 저자 보고 결과 및 실험 범위 구분.",
+      "items": [
+        [
+          "Q-PAIR",
+          "사전공개 논문",
+          "12/28 제출 · 12/29 arXiv 목록",
+          "MuSiQue·2Wiki",
+          "모델이 아직 모르는 관계에 대한 질문을 먼저 만들고, 이어지는 문서에서 답을 찾을 때 어떤 근거를 기록하는지 비교했다. 예측 능력 향상과 선택적 근거 수집 효과를 분리한다.",
+          "질문 중심 인덱싱과 그래프 view 간 조인은 독립 작성 멀티홉 QA에서 누락된 연결 근거를 찾는 데 유용하다. 문맥을 줬을 때 자기 그래프의 답변 일치가 올라간 것이 미래 예측 능력 증가를 뜻하지 않는다는 점이 핵심이다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.45303v1"
+            ],
+            [
+              "초록·버전",
+              "https://arxiv.org/abs/2612.45303"
+            ]
+          ]
+        ],
+        [
+          "SolidGeoGen",
+          "사전공개 논문",
+          "12/28 제출 · 12/29 arXiv 목록",
+          "S2Bench 2,000문항",
+          "정리 기반의 형식 표현으로 입체 도형, 도식, 정답, 단계별 추론을 함께 생성하고 멀티모달 모델의 공간 추론 능력을 개선했다.",
+          "정리 연산으로 정답과 도형의 일관성을 검증한 합성 데이터가 S2Bench 및 외부 공간·수학 평가에서 개선된 성능과 연결된다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.45237v1"
+            ],
+            [
+              "초록·버전",
+              "https://arxiv.org/abs/2612.45237"
+            ]
+          ]
+        ],
+        [
+          "The Cost of Autonomy",
+          "사전공개 논문",
+          "12/28 제출 · 12/29 arXiv 목록",
+          "335,042개 결정 재생",
+          "정답을 즉시 확인하지 않는 에이전트가 누적 손실 예산을 지키려면 얼마나 자주 실행을 보류하거나 감사를 해야 하는지 이론과 replay 실험으로 분석했다.",
+          "계속 달라지는 에이전트 결정 스트림에서 정적 신뢰 임계값 대신 감사 및 누적 손실 budget을 설계하는 근거. 더 안전한 감시 규칙은 자동화율과 trade-off가 있다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.45280v1"
+            ],
+            [
+              "초록·버전",
+              "https://arxiv.org/abs/2612.45280"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "engineering",
+      "label": "기업 기술 블로그·발표",
+      "note": "운영에서 측정된 기술 근거, 설계 판단.",
+      "items": [
+        [
+          "Meta · Astryx",
+          "공식 기술 블로그",
+          "12/28 현지 날짜",
+          "615개 외부 PR 병합 (12/15)",
+          "Meta는 6월 공개한 디자인 시스템 Astryx에서 커뮤니티 기여가 메시지 국제화와 RTL 레이아웃을 개선한 사례를 정리했다.",
+          "공개 디자인 시스템에서 다국어·방향성 같은 실제 사용 경계 조건을 기여 및 회귀 검증에 포함하는 사례.",
+          [
+            [
+              "원문",
+              "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
+            ]
+          ]
+        ],
+        [
+          "토스증권 · Kubernetes Capacity Engineering",
+          "공식 기술 블로그",
+          "12/24 전후 · 최근 7일 (검색 공개일)",
+          "250+ 워커 · 약 23,000 vCPU",
+          "토스증권은 개장 시점에 동시 부하가 몰리는 데이터 워크로드의 실측 수요를 기반으로 예약량·분산 배치·노드풀 구성을 개선했다.",
+          "데이터 파이프라인의 동시 피크에 대응할 때 실제 워크로드의 수요, 노드별 부하 분산, 적체 회복을 함께 관측한 운영 사례.",
+          [
+            [
+              "원문",
+              "https://toss.tech/article/data-platform-kubernetes"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "community",
+      "label": "Hacker News·개발자 커뮤니티",
+      "note": "동일 자료 실제 HN 원문. 점수는 집계 당시 관측.",
+      "items": [
+        [
+          "Marlin-4B",
+          "HN · 공개 모델",
+          "12/29 토론",
+          "HN 414점 · 110댓글",
+          "모델 저장소는 2.6GB 4bit Marlin-4B의 제한된 recurrent KV memory와 지연 대비 정확도를 비교했다. 제목의 큰 모델 능가 주장은 테스트 조건으로 좁혀 읽어야 한다.",
+          "정해진 메모리·응답 시간 제약 안에서 작은 로컬 모델 후보를 비교할 때 모델 크기뿐 아니라 과제별 정확도와 측정 조건을 함께 봐야 한다.",
+          [
+            [
+              "원문",
+              "https://github.com/simeronAI/marlin"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51105330"
+            ]
+          ]
+        ],
+        [
+          "Building a Statically Typed Shell",
+          "HN · 언어 설계",
+          "12/29 원문",
+          "HN 17점 · 1댓글",
+          "EYG 셸은 이전 명령의 실제 값을 다음 명령의 타입 검사에 반영하며 구조 편집과 타입 기반 자동 완성을 제공한다.",
+          "셸 명령 사용성에서 타입 정보와 실행된 값의 범위를 연결해 입력 중 오류를 조기에 찾도록 하는 실험적 설계.",
+          [
+            [
+              "원문",
+              "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51103200"
+            ]
+          ]
+        ],
+        [
+          "Using Merkle trees",
+          "HN · 암호 시스템",
+          "12/28",
+          "HN 47점 · 2댓글",
+          "Magnolia CA는 개별 인증서에 서명하는 대신 Merkle 트리와 부분 트리에 서명해 발급 로그의 append-only 일관성을 유지하려 한다.",
+          "CA 서명 컴포넌트가 검증해야 할 불변조건을 명확하게 분리하는 설계 사례.",
+          [
+            [
+              "원문",
+              "https://blog.magnolia-ca.eu/signer/"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51098273"
+            ]
+          ]
+        ],
+        [
+          "String operations are evil",
+          "HN · 글 업데이트",
+          "12/25 수정 · 12/29 토론",
+          "HN 38점 · 13댓글",
+          "CSV, SQL, 셸 등 데이터가 문자열 문법과 섞일 때 의도치 않은 해석이 발생한다는 개발자 글.",
+          "직렬화와 내부 데이터 모델의 경계를 코드에서 드러내는 것이 입력 해석 오류를 줄이는 설계 방향이다.",
+          [
+            [
+              "원문",
+              "https://boppreh.com/strings"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51110347"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "talks",
+      "label": "기술 세미나·컨퍼런스",
+      "note": "40C3 공식 발표 + 실제 영상 장면. 설명 범위와 권리 별도 표시.",
+      "items": [
+        [
+          "Putting the C in CSS",
+          "40C3 공식 발표",
+          "12/29 · 독일 현지 날짜",
+          "39분 · 368회 관측",
+          "CSS를 이용해 x86 명령을 해석하고 C에서 컴파일된 8086 바이너리를 실행하는 실험.",
+          "CPU 명령 실행의 최소 구조를 이색적인 계산 환경에서 설명하는 교육적 사례.",
+          [
+            [
+              "원문",
+              "https://media.ccc.de/v/40c3-2811-putting-the-c-in-css-x86-emulation-in-a-styling-language"
+            ]
+          ]
+        ],
+        [
+          "Modern secure messaging design",
+          "40C3 공식 발표",
+          "12/29 · 독일 현지 날짜",
+          "38분 · 252회 관측",
+          "MLS와 Air 메신저 설계 경험에서 보안·프라이버시·복원력·업데이트 간 trade-off를 설명.",
+          "암호 메커니즘 변경에 대응하기 위한 구성 요소의 추상화와 업데이트 분리라는 보안 메신저 설계 관점.",
+          [
+            [
+              "원문",
+              "https://media.ccc.de/v/40c3-3563-the-headaches-of-modern-secure-messaging-design"
+            ]
+          ]
+        ],
+        [
+          "FOSDEM VideoBox and ConfCam",
+          "40C3 공식 발표",
+          "12/29 · 독일 현지 날짜",
+          "39분 · 126회 관측",
+          "FOSDEM 영상팀이 자체 설계한 VideoBox 및 Raspberry Pi 기반 ConfCam으로 많은 회의실의 실시간 녹화·송출 장비를 운영하는 과정을 소개한다.",
+          "회의실 단위 수집 장비의 조립·설치·전원·실시간 처리를 함께 설계하는 오픈 하드웨어 운영 사례.",
+          [
+            [
+              "원문",
+              "https://media.ccc.de/v/40c3-3076-fosdem-videobox-and-confcam"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "reports": {
+    "PaperCut NG/MF 보안 업데이트": {
+      "en": "PaperCut NG/MF Security Bulletin (29 Dec 2026)",
+      "kr": "PaperCut: 복합 취약점 차단을 위한 긴급 업데이트",
+      "lead": "인터넷 공개 인쇄 관리 서버를 대상으로 한 공격 보고에 따라 여러 취약점을 함께 수정했다.",
+      "bg": "이전 12/10 업데이트를 설치한 환경에도 새 수정이 필요하다. 단일 취약점이 아닌 여러 보안 경계가 동시에 무너지는 문제가 확인되었다.",
+      "tech": [
+        "신뢰하지 않는 직렬화 데이터, 사용자 식별자 정규화, 관리 API의 권한 검사가 주요 수정 대상이다.",
+        "운영자는 대상 버전을 확인하고 업그레이드 체크리스트를 검토해야 한다. 공개 서버는 접근 제어를 재점검한다."
+      ],
+      "evidence": "벤더는 복합 공격 경로와 실제 표적 공격 보고를 확인했고, 26.0.8 및 25.0.15를 공개했다.",
+      "value": "인쇄 관리 서버의 서로 다른 인증·구성 경계를 각각 강화하고 이미 업데이트한 설치도 재검토해야 한다.",
+      "value_basis": "공식 Security Bulletin의 Update now, affected versions, security issues 및 upgrade checklist.",
+      "limits": "피해 시스템 수와 다른 제품의 영향은 확인되지 않았다. 재현 공격 및 환경별 패치 검증 미수행.",
+      "verification": "공식 벤더 공지 전문 및 버전 표 확인.",
+      "reviewed_against_primary": true
+    },
+    "mailcow 2026-12b": {
+      "en": "Moocember 2026 | Feature & Security Update",
+      "kr": "mailcow: SOGo 인증 우회성 파일 노출 긴급 수정",
+      "lead": "기본 활성화된 SOGo 구성의 취약점이 메일함의 기밀성을 위협해 긴급 이미지 업데이트가 나왔다.",
+      "bg": "메일 웹 인터페이스는 내부 컨테이너 파일과 인증 정보를 보호해야 한다. SOGo 상류 프로젝트에 수정은 있었지만 안정 릴리스가 아직 없었다.",
+      "tech": [
+        "mailcow는 필요한 상류 수정 사항을 자체 SOGo 이미지에 반영했다.",
+        "SOGo를 사용하는 설치는 2026-12b로 갱신하고 공지의 후속 인증정보 교체 지침을 검토해야 한다."
+      ],
+      "evidence": "공식 릴리스는 실제 악용 보고가 있다고 명시했다.",
+      "value": "상류 라이브러리 릴리스가 지연될 때 통합 제품에서 검증된 수정 사항을 선반영해 실제 노출 시간을 줄이는 보안 유지보수 사례.",
+      "value_basis": "원문 2026-12b 절 및 상류 수정의 이미지 반영 설명.",
+      "limits": "실제 피해 규모와 개별 서버 침해 여부는 불명. 공격 재현 없음.",
+      "verification": "공식 릴리스 본문 확인.",
+      "reviewed_against_primary": true
+    },
+    "glibc 지역 권한 취약점": {
+      "en": "A 26-year-old glibc bug gives you root without a password",
+      "kr": "glibc: 특권 프로그램의 문자열 경계 문제",
+      "lead": "glibc의 번역·인코딩 처리와 특권 프로그램 문자열 해석 사이의 취약점이 연구자에 의해 발견됐다.",
+      "bg": "정상 사용자와 특권 실행 환경의 입력 신뢰 수준이 다르다. 번역 문자열을 여러 함수에서 해석할 때 데이터가 제어 문법으로 전환될 위험이 있다.",
+      "tech": [
+        "텍스트 인코딩 변환과 출력 인터페이스의 안전 경계를 별도로 확인한다.",
+        "배포판의 glibc 및 관련 특권 유틸리티 보안 권고에서 실제 설치 버전의 수정 여부를 확인한다."
+      ],
+      "evidence": "연구자는 Debian, Ubuntu, RHEL, Fedora, Amazon Linux, Arch에서 자신들의 테스트 결과를 보고했고 glibc 수정에 협력했다고 밝혔다.",
+      "value": "특권 실행 경로에서 환경 입력, 인코딩, 출력 형식의 신뢰 경계를 함께 검증해야 한다는 근거.",
+      "value_basis": "연구자 원문 도입부, affected systems, glibc correction 설명.",
+      "limits": "공개 글의 연구자 보고이며 모든 배포판 패치 완료 및 실제 공격 피해는 미확인.",
+      "verification": "연구자 글 및 HN 원문 확인. 재현 및 공격 절차 제외.",
+      "reviewed_against_primary": true,
+      "hn": {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "source": "https://news.ycombinator.com/item?id=51109070",
+        "points": "494점 · 173댓글 · 12/30 약 08:41~08:44 KST 관측",
+        "items": [
+          [
+            "BoppreH",
+            "여러 문자열 처리 단계가 서로 다른 문법을 중첩해 경계를 약화시킨다고 지적."
+          ],
+          [
+            "josephg",
+            "내부 표현은 구조체 및 명시적인 데이터 구조로 두고 문자열은 입출력에 집중하자는 의견."
+          ],
+          [
+            "i2talics",
+            "UTF-8의 비용 문제는 실제 연산 종류에 따라 다르며 무조건 다른 인코딩으로 바꿀 필요는 없다고 반론."
+          ]
+        ]
+      }
+    },
+    "ConfusedTCP": {
+      "en": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "kr": "Linux 네트워크 스택 취약점: 커널 버전별 수정 검토",
+      "lead": "IPv4/IPv6 호환 처리의 커널 메모리 안전성 문제를 연구자가 공개했다.",
+      "bg": "호환 기능이 존재하는 커널 네트워크 코드에서는 서로 다른 주소 유형 및 데이터 구조의 해석이 정확해야 한다.",
+      "tech": [
+        "보고된 취약점의 영향은 커널 버전 및 배포판별 패치 상태에 좌우된다.",
+        "관리자는 배포판 공식 보안 추적 페이지에서 수정 상태와 권고된 완화책을 확인한다."
+      ],
+      "evidence": "oss-security 연구자 게시물 및 관련 HN 토론에서 상류 수정과 LTS 적용 여부가 논의됐다.",
+      "value": "운영 커널 업데이트는 upstream 수정과 배포판 백포트의 상태를 구분해 관리해야 한다.",
+      "value_basis": "oss-security 원문 공개 내용과 버전별 패치 상태 설명.",
+      "limits": "실제 영향 범위는 개별 커널·구성에 따라 달라진다. 공격 성공이나 모든 LTS 적용을 직접 검증하지 않았다.",
+      "verification": "공개 연구자 게시물 및 HN 논의 확인. 공격·재현 방법 제외.",
+      "reviewed_against_primary": true,
+      "hn": {
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "source": "https://news.ycombinator.com/item?id=51109304",
+        "points": "120점 · 21댓글 · 12/30 약 08:41~08:44 KST 관측",
+        "items": [
+          [
+            "wahern",
+            "호환 계층 제거로 커널 복잡도를 낮춘 OpenBSD 접근을 언급."
+          ],
+          [
+            "Quekid5",
+            "호환성 역시 채택에 중요한 조건이라는 반론."
+          ],
+          [
+            "grey-area",
+            "업스트림 수정과 배포판의 실제 패치 공급 사이의 지연을 우려."
+          ]
+        ]
+      }
+    },
+    "Google DeepMind · 암호 분석 보호장치": {
+      "en": "Dedicated cryptanalysis safeguards for Gemini",
+      "kr": "Gemini의 암호 분석 위험 제한과 방어 지원 범위",
+      "lead": "Gemini Carbon과 Neon에 광범위하게 쓰이는 암호를 약화시키는 요청을 제한하기 위한 보호장치가 배포되기 시작했다.",
+      "bg": "암호 키 교환, 통신 및 서명에 의존하는 시스템을 보호하는 동시에 정상적인 암호 연구와 방어 작업은 지원해야 한다.",
+      "tech": [
+        "모델의 이중용도 요청에 제한을 적용한다.",
+        "PQC 전환, 암호 라이브러리 사용, 방어적 코드 검토 및 교과서 학습은 계속 지원한다고 명시한다."
+      ],
+      "evidence": "공식 발표는 Carbon과 Neon 대상 단계적 도입 및 정상 요청 오차 거절 가능성을 밝혔다.",
+      "value": "모델의 보안 평가에서 공격적 암호 분석 제한과 정상 방어 요청 성공률을 별도 측정할 필요가 있음을 보여준다.",
+      "value_basis": "공식 글의 rollout, defensive security, academic research, false positives 단락.",
+      "limits": "보호장치 구조, 정량 오거절률, 공격 차단률은 공개되지 않았다. 자체 평가 없음.",
+      "verification": "공식 발표 원문 12/27 확인. 최신 24시간 신규 발표로 표시하지 않음.",
+      "reviewed_against_primary": true
+    },
+    "Q-PAIR": {
+      "en": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+      "kr": "Q-PAIR: 질문으로 지식 그래프의 누락된 근거 수집",
+      "lead": "모델이 아직 모르는 관계에 대한 질문을 먼저 만들고, 이어지는 문서에서 답을 찾을 때 어떤 근거를 기록하는지 비교했다. 예측 능력 향상과 선택적 근거 수집 효과를 분리한다.",
+      "bg": "선행 연구의 질문 기반 검색과 knowledge graph 기반 멀티홉 QA를 연속 문서에서 세계 모델을 구축하는 문제로 연결했다. 같은 증거를 고정해서 비교하지 않으면 모델이 더 잘 예측한 것인지 자신이 관심 있는 사실만 기록한 것인지 구분하기 어렵다.",
+      "tech": [
+        "문서에서 entity-relation-value 삼중항과 열린 질문을 만든다.",
+        "이전 사실·질문을 추출 프롬프트로 넣은 그래프와 넣지 않은 기준 그래프를 같은 문서 순서로 구축한다.",
+        "질문 인덱스로 근거를 검색하고 관계의 의미별 12개 view를 공유 엔티티로 연결한다.",
+        "모델이 생성한 평가 문답과 독립 작성 QA를 나눠 자기 그래프에 유리한 평가를 방지한다."
+      ],
+      "evidence": "전문 HTML v1 서론, 관련 연구, §4~7과 표 2~5, 토의 확인. 저자 보고 결과이며 재현 미수행.",
+      "value": "질문 중심 인덱싱과 그래프 view 간 조인은 독립 작성 멀티홉 QA에서 누락된 연결 근거를 찾는 데 유용하다. 문맥을 줬을 때 자기 그래프의 답변 일치가 올라간 것이 미래 예측 능력 증가를 뜻하지 않는다는 점이 핵심이다.",
+      "value_basis": "§7.2~7.3 및 Table 4, 5. 동일 그래프에서 question index 및 cross-view 비교; 입력·과제는 문서 기반 QA.",
+      "limits": "그래프의 누락 및 독립 문답의 근거 연결 여부에 달려 있다. MuSiQue 전체의 view 병합 차이는 신뢰구간에 0 포함; 다른 영역의 예측력으로 일반화할 수 없다.",
+      "verification": "arXiv 전문 및 초록 날짜 확인, 표 값 재대조. 코드 실행하지 않음.",
+      "reviewed_against_primary": true,
+      "full_text_verified": true,
+      "setup": "609개 뉴스 기사를 출판 순서로 2회 처리. MuSiQue와 2Wiki는 각각 독립 작성 1,000문항. 같은 사실 집합에서 question index 유무 및 view별 분리 검색, cross-view join, no join을 비교. 부트스트랩 95% 구간. 문맥이 예측과 증거 수집 중 무엇을 바꾸는지 확인하기 위해 질문을 동일 기준 그래프에서도 검증.",
+      "results": "뉴스 자기 그래프에서 질문-대조군 격차 2.9→7.9%p, 기준 그래프 고정 평가의 예측 향상은 뚜렷하지 않음. Table 4: Q-PAIR facts only→indexed MuSiQue 61.4→64.3%, 2Wiki 87.0→89.7%; history 포함 65.4/89.6%. 연결 가능한 문항에서 merged vs separate views +4.6%p/+3.6%p. 전체 MuSiQue +1.1%p (95% CI -0.8~+2.9).",
+      "diagram": [
+        "연속 문서",
+        "사실 추출 + 열린 질문",
+        "관계별 그래프 view / 질문 인덱스",
+        "공유 엔티티 조인 → 답변"
+      ]
+    },
+    "SolidGeoGen": {
+      "en": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+      "kr": "SolidGeoGen: 검증 가능한 입체기하 학습 데이터 합성",
+      "lead": "정리 기반의 형식 표현으로 입체 도형, 도식, 정답, 단계별 추론을 함께 생성하고 멀티모달 모델의 공간 추론 능력을 개선했다.",
+      "bg": "기존 기하 데이터 생성은 주로 평면 도형이었다. LLM이 직접 생성하는 해설은 문제의 수학적 조건과 그림이 어긋날 수 있다. 입체기하는 선·평면·3차원 변환과 시각 구조를 동시에 검증해야 한다.",
+      "tech": [
+        "GDL로 도형과 관계, 길이·각도 등 속성을 형식화한다. 472개 기호와 680개 정리군(722 분기)을 구축.",
+        "스키마 매개변수 샘플링, 정리 실행, 상징적 재생·검증, 렌더링을 분리한다.",
+        "S2Bench 10개 범주 2,000문항, S2Train 10,000문항. VISTA는 시각 구조 힌트와 상징 추론을 이용한 SFT 후 RL; OPD 및 SFT 없는 직접 RL 대조."
+      ],
+      "evidence": "전문 HTML v1 §2~5, 표 2~4 및 §9 한계 확인. 독립 모델 평가 미수행.",
+      "value": "정리 연산으로 정답과 도형의 일관성을 검증한 합성 데이터가 S2Bench 및 외부 공간·수학 평가에서 개선된 성능과 연결된다.",
+      "value_basis": "Table 3의 동일 Qwen3.5 9B/27B 비교, Table 4의 외부 7개 벤치마크 평균.",
+      "limits": "형식화된 스키마의 범위와 합성 도식 분포에 제약. 검증된 정리 단계가 열린 자연 이미지·모든 공간 과제의 신뢰성을 보장하지 않는다.",
+      "verification": "전문 HTML v1 및 표·초록 대조, 실제 학습 재현하지 않음.",
+      "reviewed_against_primary": true,
+      "full_text_verified": true,
+      "setup": "Qwen3.5-9B 및 27B base와 VISTA-SFT, VISTA-RL, VISTA-OPD, SFT 없는 직접 GRPO/GSPO 비교. 10종 공간 및 입체문제 정확도를 평가하고 외부 MathVision, DynaSolidGeo, SolidFGeo2K, SolidGeo, MindCube, MMSI, 3DSRBench에서 전이 평가. SFT 초기화와 RL의 역할을 분리하기 위한 대조 실험.",
+      "results": "Table 2: 평가한 공개 MLLM 전체 평균 30% 미만, GPT-5.6-Sol 67.2%. Table 3: 9B 14.0→37.6(SFT)→42.4%(RL), 27B 19.4→43.7→50.9%. 직접 GRPO 16.9/22.2%. Table 4 외부 평균 48.5→53.1%(9B), 52.0→57.0%(27B).",
+      "diagram": [
+        "형식 문제 스키마",
+        "GDL / theorem library",
+        "symbolic trace 검증 + 도식 렌더",
+        "S2Train → SFT → RL",
+        "S2Bench·외부 검증"
+      ]
+    },
+    "The Cost of Autonomy": {
+      "en": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "kr": "AI 에이전트 자율 실행의 비용: 숨은 오류와 감사",
+      "lead": "정답을 즉시 확인하지 않는 에이전트가 누적 손실 예산을 지키려면 얼마나 자주 실행을 보류하거나 감사를 해야 하는지 이론과 replay 실험으로 분석했다.",
+      "bg": "선택적 예측·한 번의 calibration·이후 고정 임계값, 순차 검정 및 보수적 밴딧의 관점을 오류가 숨겨진 상황의 누적 손실 제약으로 확장한다. 과거의 높은 정확도가 분포 전환 이후의 위험을 보장하지 않는다.",
+      "tech": [
+        "손실 budget과 허용 실패확률 δ를 정의하고 실행 또는 확인을 선택하는 controller를 분석한다.",
+        "노출 한도, 무작위 비공개 감사, test-then-act, 정확 guard 등 여러 규칙을 비교.",
+        "사전 예측 가능한 감사에서는 감사 자체가 편향될 수 있다. 감독자 라벨 오류가 알려지지 않으면 일부 목표는 인증 불가능하다."
+      ],
+      "evidence": "전문 HTML v1 §3~7, Table 2, Figure 3, Appendix G 결과·한계 확인. 독립 재현 및 전체 수학 증명 검산 없음.",
+      "value": "계속 달라지는 에이전트 결정 스트림에서 정적 신뢰 임계값 대신 감사 및 누적 손실 budget을 설계하는 근거. 더 안전한 감시 규칙은 자동화율과 trade-off가 있다.",
+      "value_basis": "§6.2 Real decisions E8, §6.3 reserve sweep E10, Table 2. 연구는 결정 데이터 replay와 손실 제약에 한정.",
+      "limits": "benchmark 정답키 불완전, 선정된 easy→hard 스트림 및 재생 순서에 따른 결과. 실제 운영에서 감독자 오류가 독립적이지 않을 수 있으며 검증 비용이 커진다.",
+      "verification": "전문에서 대조 조건과 수치 확인. 가정 위의 이론적 보장과 replay 성과 구분.",
+      "reviewed_against_primary": true,
+      "full_text_verified": true,
+      "setup": "Jev 1.13 31개 공개 벤치마크의 335,042개 결정 replay, Kev-9B 재검증. E8은 6,000개 결정의 easy→hard 변환 12쌍, 동일 시작부·변환 없는 대조군, E10은 초기 예산 변경. 기본 h=1, b=.02, δ=.05, 감사율 .05. 고정 임계값·conformal·Learn-then-Test 대조.",
+      "results": "E8: 초기 reserve 2에서 일부 무작위 감사 없는 규칙은 변화 후 위반 100%(conformal), 89%(Learn-then-Test), 대조군 0%; 유효 controller 각 설정에서 최대 2.4%. E10 초기 reserve 160일 때 변화 스트림 exact mixture 50% 자동 실행, audit guard 8%. 전체 실험 중 사전 지정 가설을 충족 못한 E12 등도 보고.",
+      "diagram": [
+        "결정·추정 위험",
+        "실행 / 보류·감사",
+        "관측된 라벨과 누적 손실",
+        "budget guard 갱신"
+      ]
+    },
+    "Meta · Astryx": {
+      "en": "Astryx: Building a Design System With the Community",
+      "kr": "Astryx: 국제화 및 컴포넌트 설계를 공개 기여로 확장",
+      "lead": "Meta는 6월 공개한 디자인 시스템 Astryx에서 커뮤니티 기여가 메시지 국제화와 RTL 레이아웃을 개선한 사례를 정리했다.",
+      "bg": "내부 디자인 시스템을 외부 제품과 다양한 언어 환경에 적용하려면 공통 토큰과 컴포넌트가 각 사용 환경의 요구를 표현할 수 있어야 한다.",
+      "tech": [
+        "영어 하드코딩을 사용자 제보로 확인하고 메시지 카탈로그와 locale-aware 텍스트로 보완.",
+        "RTL 렌더링 검사 및 문서/인터랙티브 playground를 통해 구현과 사용 가이드를 함께 개선.",
+        "기여자들이 실제 사용 사례를 issue 및 PR로 제안."
+      ],
+      "evidence": "공식 12/15 집계: 176명 외부 기여자, 974개 커뮤니티 PR 중 615개 병합.",
+      "value": "공개 디자인 시스템에서 다국어·방향성 같은 실제 사용 경계 조건을 기여 및 회귀 검증에 포함하는 사례.",
+      "value_basis": "공식 글의 internationalization·message catalogs·right-to-left layout 사례와 PR 집계.",
+      "limits": "다운로드 및 PR 수는 사용성이나 코드 품질 지표 자체가 아니다. 실제 컴포넌트 동작은 별도 검증하지 않음.",
+      "verification": "Meta Engineering 공식 원문 확인.",
+      "reviewed_against_primary": true
+    },
+    "토스증권 · Kubernetes Capacity Engineering": {
+      "en": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+      "kr": "쿠버네티스 용량 계획: 실측 CPU, 분산 배치와 노드풀",
+      "lead": "토스증권은 개장 시점에 동시 부하가 몰리는 데이터 워크로드의 실측 수요를 기반으로 예약량·분산 배치·노드풀 구성을 개선했다.",
+      "bg": "Kubernetes requests는 스케줄러의 배치 기준이고 실제 CPU 사용량은 트래픽 변화에 따라 달라진다. 노드 평균에만 의존하면 특정 노드 집중으로 인한 처리 지연을 놓칠 수 있다.",
+      "tech": [
+        "전송량을 CPU 사용량으로 환산해 시간대별 수요를 추산하고 requests와 비교한다.",
+        "워크로드 분산 배치 정책을 Kyverno admission 단계에서 누락 없이 주입한다.",
+        "노드풀 라벨·taint와 Git 기반 IaC로 물리 자원을 분리해 관리한다."
+      ],
+      "evidence": "Vector 전송량 기반 예측 3일차 개장 직후 5분 실제 대비 1.4% 낮음; Kafka Connect 20개 파드의 실측 CPU 17.6→75.7코어, 예약량 20코어. 적체 회복 5→15분 사례.",
+      "value": "데이터 파이프라인의 동시 피크에 대응할 때 실제 워크로드의 수요, 노드별 부하 분산, 적체 회복을 함께 관측한 운영 사례.",
+      "value_basis": "원문 Vector throughput/CPU 예측과 Kafka Connect 집중 사례, Kyverno 및 노드풀 절.",
+      "limits": "관측 수치는 토스증권의 특정 운영 클러스터·개장 시점 사례이며 다른 클러스터의 개선률은 아님.",
+      "verification": "공식 기사 본문 확인. 정확 게시 시각 미표기, 검색 공개일 보강.",
+      "reviewed_against_primary": true
+    },
+    "Marlin-4B": {
+      "en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "kr": "Marlin-4B: 제한 KV 메모리와 경량 모델 성능 비교",
+      "lead": "모델 저장소는 2.6GB 4bit Marlin-4B의 제한된 recurrent KV memory와 지연 대비 정확도를 비교했다. 제목의 큰 모델 능가 주장은 테스트 조건으로 좁혀 읽어야 한다.",
+      "bg": "로컬 추론에서 모델 크기·캐시 메모리·디코딩 속도와 정확도의 균형이 중요하다. 비교 시 추론 모드와 토큰 제한을 맞춰야 한다.",
+      "tech": [
+        "Qwen3.5-4B 기반 4bit 가중치, 512개 bounded slots를 사용하는 공개 평가.",
+        "6개 시험 GPQA, MATH-500, HumanEval, MBPP, IFEval, LiveCodeBench에 동일 zero-shot greedy No-Think, max_tokens 2048 조건.",
+        "동일 표에서 Gemma 4 12B 평균 78.0%는 Marlin-4B 66.0%보다 높다."
+      ],
+      "evidence": "README: M4 Max 114.9 tok/s 주장, 6-exam 평균 66.0% 대 Devstral Small 2 24B 65.1%, Gemma 4 E2B 61.7%.",
+      "value": "정해진 메모리·응답 시간 제약 안에서 작은 로컬 모델 후보를 비교할 때 모델 크기뿐 아니라 과제별 정확도와 측정 조건을 함께 봐야 한다.",
+      "value_basis": "저장소 README Benchmarks Section 1 및 6-Exam Average 행; HN 제목의 비교 범위와 다름.",
+      "limits": "저자 자체 평가, 전체 논문 분석이나 M4 Max 성능 재측정 하지 않음. 일반적 우위 주장 불가.",
+      "verification": "공식 프로젝트 README 및 표, HN 실제 토론 확인.",
+      "reviewed_against_primary": true,
+      "hn": {
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "source": "https://news.ycombinator.com/item?id=51105330",
+        "points": "414점 · 110댓글 · 12/30 약 08:41~08:44 KST 관측",
+        "items": [
+          [
+            "go_elmo",
+            "작은 특화 모델을 지속적으로 운용할 가능성을 언급."
+          ],
+          [
+            "calebkaiser",
+            "도메인 경계를 적절히 고르는 일이 어렵고 일반 문제 해결력과 프레임워크 학습 사이에 차이가 있다고 지적."
+          ],
+          [
+            "mips_avatar",
+            "산문 등 일부 품질은 평가하기 어렵다고 지적."
+          ],
+          [
+            "CostasSarantino",
+            "Marlin 자체는 좁은 특화 모델이 아니라 다양한 영역을 학습했다고 설명."
+          ]
+        ]
+      }
+    },
+    "Building a Statically Typed Shell": {
+      "en": "Building a statically typed shell",
+      "kr": "EYG: 상태를 보존하는 정적 타입 셸",
+      "lead": "EYG 셸은 이전 명령의 실제 값을 다음 명령의 타입 검사에 반영하며 구조 편집과 타입 기반 자동 완성을 제공한다.",
+      "bg": "일반 셸에서는 텍스트 기반 인자와 파이프라인의 오류가 런타임에만 드러나기 쉽다. 셸의 실행 세션은 이전 명령 결과를 계속 보유하므로 일반 컴파일러와 타입 검사 조건이 다르다.",
+      "tech": [
+        "structural typing, tagged union, algebraic effects.",
+        "실제 값이 결정되면 union variant를 좁혀 이후 명령에 사용한다.",
+        "매 입력 시 타입 검사, 레코드 필드 선택, 효과 및 실행 기록 표시."
+      ],
+      "evidence": "글의 int_parse 예시에서 실제 Ok 결과에 따라 편집기가 해당 분기 하나만 제안한다.",
+      "value": "셸 명령 사용성에서 타입 정보와 실행된 값의 범위를 연결해 입력 중 오류를 조기에 찾도록 하는 실험적 설계.",
+      "value_basis": "원문 Keeping shell scope, No type declarations 및 구조 편집 예시.",
+      "limits": "프로토타입 소개이며 파괴적 작업 전체 안전성이나 기존 CLI 호환성을 증명한 것은 아니다.",
+      "verification": "원문 프로젝트 설명 및 HN 댓글 확인.",
+      "reviewed_against_primary": true,
+      "hn": {
+        "title": "Building a Statically Typed Shell",
+        "source": "https://news.ycombinator.com/item?id=51103200",
+        "points": "17점 · 1댓글 · 12/30 약 08:41~08:44 KST 관측",
+        "items": [
+          [
+            "relyks",
+            "Nushell도 점진적이고 강한 타입을 지원하며 새로운 CLI를 학습하는 에이전트에 이런 도구가 유용할 수 있다는 의견."
+          ]
+        ]
+      }
+    },
+    "Using Merkle trees": {
+      "en": "Using Merkle trees as a final line of defense (and a challenge!)",
+      "kr": "Merkle Tree Certificates: 인증서 발급 기록의 일관성 경계",
+      "lead": "Magnolia CA는 개별 인증서에 서명하는 대신 Merkle 트리와 부분 트리에 서명해 발급 로그의 append-only 일관성을 유지하려 한다.",
+      "bg": "일반 인증 기관이 침해되면 잘못 발급된 인증서를 탐지하고 신뢰를 복구해야 한다. 발급 사실의 공개 로그와 서명 경계를 결합해 일부 오류를 탐지 가능한 상태로 유지한다.",
+      "tech": [
+        "Merkle 해시 트리로 발급 항목의 포함 및 일관성 증거를 표현한다.",
+        "발급 로그에 존재하지 않는 인증서에는 유효한 트리 기반 증거가 없다.",
+        "서명자의 책임을 로그 일관성 확인으로 좁히려는 설계."
+      ],
+      "evidence": "원문은 append-only 일관성 경계가 유지되면 부정 발급의 공개 탐지 가능성이 생긴다고 제안한다.",
+      "value": "CA 서명 컴포넌트가 검증해야 할 불변조건을 명확하게 분리하는 설계 사례.",
+      "value_basis": "공식 설계글의 도입부 및 signer architecture에서 제시한 signed log consistency.",
+      "limits": "구현 소개·설계 주장으로 독립 보안감사나 현재 전체 서비스의 실효성은 확인되지 않음.",
+      "verification": "Magnolia 공식 기술글 본문 및 HN 실제 토론 확인.",
+      "reviewed_against_primary": true,
+      "hn": {
+        "title": "Using Merkle trees as a final line of defense and a challenge",
+        "source": "https://news.ycombinator.com/item?id=51098273",
+        "points": "47점 · 2댓글 · 12/30 약 08:41~08:44 KST 관측",
+        "items": [
+          [
+            "progbits",
+            "서명기에도 Linux의 큰 네트워크 코드가 남는 점을 지적하며 더 작은 네트워크 스택 가능성을 질문."
+          ],
+          [
+            "progbits",
+            "기술적으로 흥미로운 글인데 논의가 적다고 아쉬움을 표시."
+          ]
+        ]
+      }
+    },
+    "String operations are evil": {
+      "en": "String operations are evil, pick a better data structure instead",
+      "kr": "문자열로 구조를 표현할 때 생기는 오류와 설계 대안",
+      "lead": "CSV, SQL, 셸 등 데이터가 문자열 문법과 섞일 때 의도치 않은 해석이 발생한다는 개발자 글.",
+      "bg": "문자열은 전달 표현이고 데이터 구조는 프로그램 내 불변조건을 드러낸다. 서로 다른 문법을 조합할 때 escaping만으로 충분하지 않을 수 있다.",
+      "tech": [
+        "구조적 파싱, 쿼리 매개변수, 인자의 구조화 등 해당 표현과 데이터 분리를 제안한다.",
+        "외부 인터페이스에서 텍스트가 필수인 경우 변환 경계를 제한한다."
+      ],
+      "evidence": "일련의 공개 사례를 통해 문자열 처리 실수의 위험을 설명한다.",
+      "value": "직렬화와 내부 데이터 모델의 경계를 코드에서 드러내는 것이 입력 해석 오류를 줄이는 설계 방향이다.",
+      "value_basis": "원문 CSV/SQL/shell 사례 및 대안 설명.",
+      "limits": "논설이며 구조적 표현이 모든 오류를 방지한다는 실험은 없다. 레거시 시스템과 호환성도 고려해야 한다.",
+      "verification": "원문 수정일과 HN 논의 확인.",
+      "reviewed_against_primary": true,
+      "hn": {
+        "title": "String operations are evil, pick a better data structure instead",
+        "source": "https://news.ycombinator.com/item?id=51110347",
+        "points": "38점 · 13댓글 · 12/30 약 08:41~08:44 KST 관측",
+        "items": [
+          [
+            "tikhonj",
+            "파일 이름이 명령 인자로 잘못 해석될 수 있어 구조화된 셸 호출을 제안."
+          ],
+          [
+            "bestouff",
+            "많은 CLI는 옵션과 데이터 구분 기호를 지원한다고 지적."
+          ],
+          [
+            "jmclnx",
+            "오래된 시스템에서는 텍스트만 지원하는 사례가 있다고 반론."
+          ],
+          [
+            "BoppreH",
+            "텍스트 통로를 유지하되 명시적 구조와 버전, 검증된 변환 경계로 제한하자는 의견."
+          ]
+        ]
+      }
+    },
+    "Putting the C in CSS": {
+      "en": "Putting the C in CSS: x86 emulation in a \"styling\" language",
+      "kr": "CSS로 구현한 Intel 8086 에뮬레이터",
+      "lead": "CSS를 이용해 x86 명령을 해석하고 C에서 컴파일된 8086 바이너리를 실행하는 실험.",
+      "bg": "에뮬레이터는 원래 CPU의 레지스터, 메모리, 명령 실행 상태를 다른 계산 시스템에서 모사한다. CSS가 상태 표현과 연산을 어떻게 감당하는지가 발표 주제다.",
+      "tech": [
+        "Intel 8086 명령어 집합 및 instruction pointer를 소개한다.",
+        "C 예시에서 명령어로 변환되는 출력 코드 장면을 제시한다.",
+        "CSS가 에뮬레이터의 상태 및 명령 처리에 사용된다."
+      ],
+      "evidence": "공식 설명과 10분 instruction pointer, 20분 example output program 슬라이드 확인.",
+      "value": "CPU 명령 실행의 최소 구조를 이색적인 계산 환경에서 설명하는 교육적 사례.",
+      "value_basis": "공식 행사 요약 및 10:00/20:00 슬라이드.",
+      "limits": "일반 x86 호환성이나 웹 성능 개선을 증명한 것은 아니다. 전체 에뮬레이터 실행 검증 없음.",
+      "verification": "공식 행사 설명, 영상 10:00/20:00 실제 프레임 육안 확인. CC BY 4.0; 전체 영상·자막 전문 미확인.",
+      "reviewed_against_primary": true,
+      "seminar": true,
+      "diagram": [
+        "C 소스 / GCC",
+        "8086 바이너리",
+        "CSS 에뮬레이터",
+        "레지스터·메모리·출력"
+      ],
+      "visual": [
+        {
+          "asset": "assets/talks/2026-12-30/2811-600.webp",
+          "caption": "Lyra Rebane · 10:00 · Instruction pointer: 다음 실행 명령 위치 · CCC/c3voc, CC BY 4.0 (경량 캡처)",
+          "source": "https://media.ccc.de/v/40c3-2811-putting-the-c-in-css-x86-emulation-in-a-styling-language",
+          "width": 960,
+          "height": 768
+        },
+        {
+          "asset": "assets/talks/2026-12-30/2811-1200.webp",
+          "caption": "Lyra Rebane · 20:00 · Example output program: 출력 명령의 변환 · CCC/c3voc, CC BY 4.0 (경량 캡처)",
+          "source": "https://media.ccc.de/v/40c3-2811-putting-the-c-in-css-x86-emulation-in-a-styling-language",
+          "width": 960,
+          "height": 768
+        }
+      ]
+    },
+    "Modern secure messaging design": {
+      "en": "The headaches of modern secure messaging design",
+      "kr": "보안 메신저의 모듈화와 회복탄력성 설계",
+      "lead": "MLS와 Air 메신저 설계 경험에서 보안·프라이버시·복원력·업데이트 간 trade-off를 설명.",
+      "bg": "종단간 암호화만으로 메신저의 모든 요구를 충족할 수 없다. 네트워크 장애, 정책 변화, 암호 기술의 갱신과 사용자 경험도 영향을 받는다.",
+      "tech": [
+        "MLS 생태계와 Air의 설계 경험을 기반으로 구조적 선택을 비교.",
+        "network, censorship, adversarial resilience를 나눠 논의.",
+        "메신저와 crypto 모듈 사이 추상화, 업데이트 전파의 속도를 고려."
+      ],
+      "evidence": "실제 10:00 resilience 슬라이드, 20:00 crypto v1→v2 modularity/agility 도식 확인.",
+      "value": "암호 메커니즘 변경에 대응하기 위한 구성 요소의 추상화와 업데이트 분리라는 보안 메신저 설계 관점.",
+      "value_basis": "발표 20:00 Modularity and agility 슬라이드 및 공식 설명.",
+      "limits": "발표에서 제시한 설계 관점이며 메시지 프로토콜 검증 또는 성능 비교를 수행하지 않았다.",
+      "verification": "공식 행사 설명, 영상 10:00/20:00 실제 프레임 육안 확인. CC BY 4.0; 전체 영상·자막 전문 미확인.",
+      "reviewed_against_primary": true,
+      "seminar": true,
+      "diagram": [
+        "메신저 UX",
+        "메시지·그룹 관리",
+        "MLS/crypto 모듈",
+        "업데이트 전파 / 네트워크 복원"
+      ],
+      "visual": [
+        {
+          "asset": "assets/talks/2026-12-30/3563-600.webp",
+          "caption": "Raphael Robert · Konrad Kohbrok · 10:00 · More than reliability: Resilience · CCC/c3voc, CC BY 4.0 (경량 캡처)",
+          "source": "https://media.ccc.de/v/40c3-3563-the-headaches-of-modern-secure-messaging-design",
+          "width": 960,
+          "height": 768
+        },
+        {
+          "asset": "assets/talks/2026-12-30/3563-1200.webp",
+          "caption": "Raphael Robert · Konrad Kohbrok · 20:00 · Modularity and agility: Messenger/crypto v1→v2 · CCC/c3voc, CC BY 4.0 (경량 캡처)",
+          "source": "https://media.ccc.de/v/40c3-3563-the-headaches-of-modern-secure-messaging-design",
+          "width": 960,
+          "height": 768
+        }
+      ]
+    },
+    "FOSDEM VideoBox and ConfCam": {
+      "en": "FOSDEM VideoBox and ConfCam",
+      "kr": "30개 이상 회의실의 영상 수집용 오픈 하드웨어",
+      "lead": "FOSDEM 영상팀이 자체 설계한 VideoBox 및 Raspberry Pi 기반 ConfCam으로 많은 회의실의 실시간 녹화·송출 장비를 운영하는 과정을 소개한다.",
+      "bg": "많은 방을 적은 인원으로 설치하고 철수하며 영상·오디오를 안정적으로 수집해야 하는 행사 규모의 시스템 요구.",
+      "tech": [
+        "1U quarter-depth 장비로 영상·오디오 믹싱, Go 기반 Fazantix 믹서를 활용.",
+        "Raspberry Pi 기반 ConfCam, PETG 및 목재 구조를 사용한 카메라 하드웨어.",
+        "전원 보드의 격리 포트, 팬 제어, 센서 등 물리적 운영 요건을 검토."
+      ],
+      "evidence": "공식 행사 소개와 실제 10:00 digital audio mixer 과거 사례, 20:00 Power board 슬라이드 확인.",
+      "value": "회의실 단위 수집 장비의 조립·설치·전원·실시간 처리를 함께 설계하는 오픈 하드웨어 운영 사례.",
+      "value_basis": "공식 행사 설명(30+ rooms, video box/ConfCam)과 20:00 Power board 슬라이드.",
+      "limits": "100% uptime은 행사 요구로 소개된 것이며 실측 가동률 결과가 아니다. 영상 전체 및 하드웨어 테스트 미실시.",
+      "verification": "공식 행사 설명, 영상 10:00/20:00 실제 프레임 육안 확인. CC BY 4.0; 전체 영상·자막 전문 미확인.",
+      "reviewed_against_primary": true,
+      "seminar": true,
+      "diagram": [
+        "ConfCam / 발표 입력",
+        "VideoBox 영상·오디오 믹싱",
+        "Go Fazantix / 인코딩",
+        "스트리밍 및 저장"
+      ],
+      "visual": [
+        {
+          "asset": "assets/talks/2026-12-30/3076-600.webp",
+          "caption": "Vasil Kolev · Angel Angelov · Martijn Braam · 10:00 · Short history: digital audio mixer · CCC/c3voc, CC BY 4.0 (경량 캡처)",
+          "source": "https://media.ccc.de/v/40c3-3076-fosdem-videobox-and-confcam",
+          "width": 960,
+          "height": 768
+        },
+        {
+          "asset": "assets/talks/2026-12-30/3076-1200.webp",
+          "caption": "Vasil Kolev · Angel Angelov · Martijn Braam · 20:00 · Power board: 격리 전원, 팬 제어, 온도 센서 · CCC/c3voc, CC BY 4.0 (경량 캡처)",
+          "source": "https://media.ccc.de/v/40c3-3076-fosdem-videobox-and-confcam",
+          "width": 960,
+          "height": 768
+        }
+      ]
+    }
+  }
+}
