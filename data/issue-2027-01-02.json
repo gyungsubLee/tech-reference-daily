@@ -1,0 +1,1584 @@
+{
+  "date": "2027-01-02",
+  "window": "2027.01.01 08:00~01.02 08:00 KST 중심 · 08:40~08:49 원문 확인 · 날짜만 있는 자료는 발행처 표기",
+  "audit": [
+    "확인한 공식 기술 발표와 주요 이슈는 건수 제한 없이 반영했다. 최근 일주일의 논문·발표와 새로 주목받은 자료를 보강했다. 필수 트랙도 원문 접근 범위에 한정된다.",
+    "기술 가치 35 · 검증 근거 30 · 신규성 20 · 화제성 15 기준으로 선별했다. HN 점수와 댓글 수는 1/2 08:40~08:41 KST 공개 API 표본이다. 개별 댓글의 의미를 요약했으며 전체 여론이나 실시간 순위가 아니다.",
+    "xAI 뉴스·상태 및 공식 X는 직접 확인하지 못했다. SpaceXSI와 Grok 개발 문서에서는 전호 이후 새 발표를 확인하지 못했다. 동적 목록과 접근 실패는 미발행과 구분했다.",
+    "논문은 arXiv 사전공개 v1의 실험 조건과 결과표를 대조했다. 수치는 독립 재현 결과가 아니다. 세미나 화면은 CC BY 4.0 공식 영상에서 선별했다."
+  ],
+  "source_checks": [
+    {
+      "name": "OpenAI · News",
+      "url": "https://openai.com/news/",
+      "status": "뉴스 목록 12/23까지 · 창 내 신규 기술 글 미확인"
+    },
+    {
+      "name": "OpenAI · Research",
+      "url": "https://openai.com/research/",
+      "status": "연구 목록 확인 · 창 내 신규 채택 0건"
+    },
+    {
+      "name": "OpenAI · API",
+      "url": "https://platform.openai.com/docs/changelog",
+      "status": "API 변경 목록 12/21 항목 확인 · 추가 채택 없음"
+    },
+    {
+      "name": "OpenAI · Codex",
+      "url": "https://developers.openai.com/codex/changelog/",
+      "status": "12/23 CLI 항목 확인 · 신규 정식 발표 미확인"
+    },
+    {
+      "name": "Anthropic · News",
+      "url": "https://www.anthropic.com/news",
+      "status": "공지 목록 확인 · 새 기술 발표 미확인"
+    },
+    {
+      "name": "Anthropic · Research",
+      "url": "https://www.anthropic.com/research",
+      "status": "연구 목록에서 이번 창 신규 발표 미확인"
+    },
+    {
+      "name": "Anthropic · Engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "status": "표시된 엔지니어링 글 11/25까지"
+    },
+    {
+      "name": "Anthropic · Claude API",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "status": "12/22 변경까지 노출 · 창 내 신규 미확인"
+    },
+    {
+      "name": "Anthropic · Status",
+      "url": "https://status.claude.com/",
+      "status": "1/1 iOS 구매 지연 복구는 결제 안내 중심이라 제외"
+    },
+    {
+      "name": "Google · DeepMind",
+      "url": "https://deepmind.google/blog/",
+      "status": "Gemini Helium 등 12월 게시 목록 확인 · 신규 채택 없음"
+    },
+    {
+      "name": "Google · Google Research",
+      "url": "https://research.google/blog/",
+      "status": "목록 상단 12/15 · 창 내 신규 미확인"
+    },
+    {
+      "name": "Google · Gemini",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "status": "12/22 항목 확인 · 추가 채택 없음"
+    },
+    {
+      "name": "Google · Google Blog",
+      "url": "https://blog.google/technology/ai/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Google · developers",
+      "url": "https://developers.googleblog.com/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "xAI/Grok · News",
+      "url": "https://x.ai/news",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "xAI/Grok · API",
+      "url": "https://docs.grok.com/developers/release-notes",
+      "status": "Grok 5는 전호 수록 · 신규 기술 변경 미확인"
+    },
+    {
+      "name": "xAI/Grok · GitHub",
+      "url": "https://github.com/xai-org",
+      "status": "플러그인 저장소의 업데이트 날짜와 실제 릴리스를 구분했다"
+    },
+    {
+      "name": "xAI/Grok · Status",
+      "url": "https://status.x.ai/history",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "xAI/Grok · X",
+      "url": "https://x.com/xai",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "xAI/Grok · Grok",
+      "url": "https://x.com/grok",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "Meta AI",
+      "url": "https://ai.meta.com/blog/",
+      "status": "최신 표시 글이 7월로 오래돼 현재성 미확인"
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "목록 상단 12/14 · 신규 미확인"
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Apple ML",
+      "url": "https://machinelearning.apple.com/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog",
+      "status": "Abacus.AI와 Harness Hub 작성 글 확인 · HF 자체 발표 아님"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://github.com/deepseek-ai",
+      "status": "Harness 알파 릴리스 채택"
+    },
+    {
+      "name": "Qwen",
+      "url": "https://qwenlm.github.io/blog/",
+      "status": "신규 블로그 이전 안내 · 구 목록은 현재성 미확인"
+    },
+    {
+      "name": "Thinking Machines",
+      "url": "https://thinkingmachines.ai/blog/",
+      "status": "목록에서 1/1 신규 기술 글 미확인"
+    },
+    {
+      "name": "HF Papers",
+      "url": "https://huggingface.co/papers",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "status": "cs 분야별 최근 목록 및 선정 전문 5편 확인"
+    },
+    {
+      "name": "OpenReview",
+      "url": "https://openreview.net/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "PMLR",
+      "url": "https://proceedings.mlr.press/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "ACL Anthology",
+      "url": "https://aclanthology.org/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "NeurIPS",
+      "url": "https://proceedings.neurips.cc/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "CVF",
+      "url": "https://openaccess.thecvf.com/",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "USENIX",
+      "url": "https://www.usenix.org/publications/proceedings",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "PVLDB",
+      "url": "https://www.vldb.org/pvldb/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://blog.cloudflare.com/",
+      "status": "목록에서 창 내 신규 채택 0건"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://netflixtechblog.com/",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "Uber",
+      "url": "https://www.uber.com/blog/engineering/",
+      "status": "HTTP 406 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "Meta Engineering",
+      "url": "https://engineering.fb.com/",
+      "status": "목록에 12/21까지 표시 · 신규 미확인"
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.com/category/engineering",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "AWS Architecture",
+      "url": "https://aws.amazon.com/blogs/architecture/",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "Google Cloud",
+      "url": "https://cloud.google.com/blog/",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.blog/engineering/",
+      "status": "DNS 글은 앞선 호에 수록"
+    },
+    {
+      "name": "Stripe",
+      "url": "https://stripe.com/blog",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "NAVER D2",
+      "url": "https://d2.naver.com/",
+      "status": "연말결산 기존 수록 · 오늘 새 채택 없음"
+    },
+    {
+      "name": "Kakao Tech",
+      "url": "https://tech.kakao.com/",
+      "status": "소개 화면 중심 · 게시 시각 미확인"
+    },
+    {
+      "name": "Toss",
+      "url": "https://toss.tech/",
+      "status": "12/28 문서 OCR 운영기 채택"
+    },
+    {
+      "name": "Woowahan",
+      "url": "https://techblog.woowahan.com/",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "status": "HN 상단과 API를 대조해 선별"
+    },
+    {
+      "name": "HN API",
+      "url": "https://github.com/HackerNews/API",
+      "status": "공식 API의 항목·상위 댓글 일부 확인"
+    },
+    {
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "status": "공개 트렌딩 목록 확인 · 별도 채택 없음"
+    },
+    {
+      "name": "GeekNews",
+      "url": "https://news.hada.io/",
+      "status": "HTTP 403 · 접근 제한, 신규 여부 미확인"
+    },
+    {
+      "name": "Lobsters",
+      "url": "https://lobste.rs/",
+      "status": "공개 목록 확인 · 별도 채택 없음"
+    },
+    {
+      "name": "InfoQ Presentations",
+      "url": "https://www.infoq.com/presentations/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "CNCF",
+      "url": "https://www.cncf.io/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "NVIDIA On-Demand",
+      "url": "https://www.nvidia.com/en-us/on-demand/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "CCC media",
+      "url": "https://media.ccc.de/",
+      "status": "40C3 프로그램·공식 영상 2건 선별"
+    },
+    {
+      "name": "USENIX",
+      "url": "https://www.usenix.org/conferences",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "NeurIPS",
+      "url": "https://neurips.cc/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "ICLR",
+      "url": "https://iclr.cc/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "ICML",
+      "url": "https://icml.cc/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Apple Developer",
+      "url": "https://developer.apple.com/videos/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "SWE-bench",
+      "url": "https://www.swebench.com/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "MLCommons",
+      "url": "https://mlcommons.org/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "Rust",
+      "url": "https://blog.rust-lang.org/",
+      "status": "2026년 글 목록 확인 · 창 내 추가 채택 없음"
+    },
+    {
+      "name": "Go",
+      "url": "https://go.dev/blog/",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "React",
+      "url": "https://react.dev/blog",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.CV",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "status": "Clio 전문과 표 확인"
+    },
+    {
+      "name": "arXiv cs.DC",
+      "url": "https://arxiv.org/list/cs.DC/recent",
+      "status": "Fast Tokens, Slow Agents 전문과 표 확인"
+    },
+    {
+      "name": "arXiv cs.DB",
+      "url": "https://arxiv.org/list/cs.DB/recent",
+      "status": "Redis 청크 실험 전문과 표 확인"
+    },
+    {
+      "name": "arXiv cs.OS",
+      "url": "https://arxiv.org/list/cs.OS/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.PL",
+      "url": "https://arxiv.org/list/cs.PL/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.SE",
+      "url": "https://arxiv.org/list/cs.SE/recent",
+      "status": "SWE-Unship 전문과 표 확인"
+    },
+    {
+      "name": "arXiv cs.IR",
+      "url": "https://arxiv.org/list/cs.IR/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "arXiv cs.CR",
+      "url": "https://arxiv.org/list/cs.CR/recent",
+      "status": "공개 목록 일부 확인 · 추가 채택 0건, 미발행 단정 불가"
+    },
+    {
+      "name": "MachineLearning",
+      "url": "https://www.reddit.com/r/MachineLearning/hot/",
+      "status": "화면 제목만 노출 · 본문 확인 불가"
+    },
+    {
+      "name": "LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/hot/",
+      "status": "화면 제목만 노출 · 본문 확인 불가"
+    },
+    {
+      "name": "rust",
+      "url": "https://www.reddit.com/r/rust/hot/",
+      "status": "화면 제목만 노출 · 본문 확인 불가"
+    },
+    {
+      "name": "HN topstories",
+      "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "status": "상단 75개 공개 항목을 표본으로 확인"
+    },
+    {
+      "name": "40C3",
+      "url": "https://media.ccc.de/c/40c3",
+      "status": "40C3 두 발표의 본문·영상 대조"
+    },
+    {
+      "name": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/",
+      "status": "R2 지연 공식 이력 채택"
+    },
+    {
+      "name": "OpenAI Status",
+      "url": "https://status.openai.com/",
+      "status": "현재 정상 · 별도 과거 복구 기록 채택"
+    },
+    {
+      "name": "SpaceXSI",
+      "url": "https://spacexsi.com/news",
+      "status": "Grok 5 12/31 발표는 전호 수록"
+    },
+    {
+      "name": "CNCF 블로그",
+      "url": "https://www.cncf.io/blog/",
+      "status": "12/30까지 보인 상단 3건은 전호 수록"
+    },
+    {
+      "name": "GitHub 상태 API",
+      "url": "https://www.githubstatus.com/api/v2/incidents.json",
+      "status": "최근 Actions 지연은 전호에 복구 수록"
+    },
+    {
+      "name": "OpenAI 상태 API",
+      "url": "https://status.openai.com/api/v2/incidents.json",
+      "status": "Work·Projects 오류 실제 시각과 공지 생성 시각 확인"
+    },
+    {
+      "name": "Cloudflare 상태 API",
+      "url": "https://www.cloudflarestatus.com/api/v2/incidents.json",
+      "status": "R2 Monitoring 상태 확인"
+    },
+    {
+      "name": "DeepSeek 릴리스",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "status": "1/1 알파 변경 원문 채택"
+    },
+    {
+      "name": "Codex 릴리스",
+      "url": "https://github.com/openai/codex/releases",
+      "status": "12/28 사전판 표시 · 추가 채택 없음"
+    },
+    {
+      "name": "Claude Code 릴리스",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "status": "12/24 버전 표시 · 창 내 신규 미확인"
+    },
+    {
+      "name": "xAI 플러그인",
+      "url": "https://github.com/xai-org/plugin-marketplace/releases",
+      "status": "릴리스 목록 비어 있음"
+    },
+    {
+      "name": "HF Papers 1/1",
+      "url": "https://huggingface.co/api/daily_papers?date=2027-01-01",
+      "status": "19건 목록 확인"
+    },
+    {
+      "name": "Gandi",
+      "url": "https://status.gandi.net",
+      "status": "호스팅 장애와 별개 정비 공지 확인"
+    },
+    {
+      "name": "Microsoft TRELLIS.3",
+      "url": "https://github.com/microsoft/TRELLIS.3/commits/main/",
+      "status": "12/31 문서 변경 확인 · 프로젝트·저장소 대조"
+    },
+    {
+      "name": "40C3 광섬유",
+      "url": "https://media.ccc.de/v/40c3-2894-about-time-a-deep-dive-into-clock-comparisons-using-telecommunication-fibers",
+      "status": "공식 발표 및 20:00 화면 확인"
+    },
+    {
+      "name": "40C3 PIO",
+      "url": "https://media.ccc.de/v/40c3-2970-routing-ohne-cpu-pio-am-limit",
+      "status": "공식 발표 및 20:00·25:00 화면 확인"
+    }
+  ],
+  "groups": [
+    {
+      "id": "issues",
+      "label": "주요 이슈 · 필수 수집",
+      "items": [
+        [
+          "Cloudflare R2: 서유럽에서 해외 버킷으로 가는 일부 요청 지연",
+          "장애 · 모니터링",
+          "1/1 17:12 UTC 공지 · 1/2 02:12 KST",
+          "경로별 영향",
+          "서유럽에서 북미 버킷으로 향하는 요청의 지연이 커졌다. 수정 적용 후에도 공식 상태는 관찰 중이다.",
+          "R2 응답 시간을 해석할 때 전체 평균과 문제가 발생한 지역 쌍의 지연을 구분할 근거다.",
+          [
+            [
+              "원문",
+              "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
+            ]
+          ]
+        ],
+        [
+          "Gandi: 사이트가 열려도 호스팅 관리 기능은 별개다",
+          "장애 · 후속",
+          "1/1 16:40 UTC 갱신 · HN 1/2 07:43 KST",
+          "10점 · 댓글 3개",
+          "Gandi는 웹사이트와 사설망은 정상 동작할 것으로 보지만 호스팅 관리 기능 일부는 여전히 사용할 수 없다고 밝혔다.",
+          "서비스 점검 시 접속 시험만으로는 관리 작업의 복구 여부를 판정할 수 없다.",
+          [
+            [
+              "원문",
+              "https://status.gandi.net/incidents/t97097qj3j6g"
+            ],
+            [
+              "별도 정비 공지",
+              "https://status.gandi.net/incidents/vyz69nl4njp4"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51153254"
+            ]
+          ]
+        ],
+        [
+          "Vim 보안 권고: 파일 안의 편집기 설정을 읽는 경로 수정",
+          "보안 · 재조명",
+          "12/27 권고 · HN 12/29 04:09 KST",
+          "40점 · 댓글 7개",
+          "Vim은 파일에 들어 있는 편집 설정을 처리할 때 명령 실행 위험이 발생하는 문제를 수정했다.",
+          "설정 제한만 믿기보다 설치된 Vim 패키지에 수정이 포함됐는지 확인하는 기준이다.",
+          [
+            [
+              "원문",
+              "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51092557"
+            ]
+          ]
+        ],
+        [
+          "장난감 전화기 펌웨어: 통신 코드와 실제 송신을 구분한 사례",
+          "외부 기기 분석",
+          "12/31 원문 · HN 1/1 17:13 KST",
+          "331점 · 댓글 112개",
+          "PH05 장난감의 펌웨어에서 가입자 식별 정보를 보고하고 문자 전송 지시를 받는 코드가 발견됐다. 이 장난감에서 실제 송신은 확인되지 않았다.",
+          "펌웨어에서 통신 기능을 찾는 것과 해당 기기에서 네트워크 전송을 입증하는 것은 다른 검증 단계다.",
+          [
+            [
+              "원문",
+              "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51144190"
+            ]
+          ]
+        ],
+        [
+          "ChatGPT Work와 Projects: 메시지 전송 오류가 발생했던 구간",
+          "공식 복구 기록 · 뒤늦게 등록",
+          "1/1 00:27 UTC 기록 생성",
+          "약 18분",
+          "OpenAI는 12월 31일 11:51~12:09 PST에 일부 사용자가 메시지를 전송할 때 오류를 겪었다고 밝혔다.",
+          "오류 기록을 비교할 때 공지가 생성된 시각이 아니라 실제 전송 실패 구간을 대조해야 한다.",
+          [
+            [
+              "원문",
+              "https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S"
+            ],
+            [
+              "상태 API",
+              "https://status.openai.com/api/v2/incidents.json"
+            ]
+          ]
+        ]
+      ],
+      "note": "공식 장애 공지, 보안 권고, 외부 기기 관측을 구분했다."
+    },
+    {
+      "id": "official",
+      "label": "글로벌 AI 연구소·기업 공식 발표",
+      "items": [
+        [
+          "TRELLIS.3: 컵 전체를 다시 만들지 않고 손잡이만 고친다",
+          "Microsoft · 연구 공개 재조명",
+          "12/30 논문 · 12/31 저장소 갱신 · HN 1/2 02:06 KST",
+          "617점 · 댓글 207개",
+          "새 형상 생성과 국소 편집을 같은 질문으로 바꿨다. 어느 영역을 다시 만들고, 주변에서 어떤 표면을 이어받을 것인가?",
+          "손잡이 교체와 독립 부품 생성에서 주변 표면을 연결할지 여부를 다르게 지정할 수 있다.",
+          [
+            [
+              "원문",
+              "https://microsoft.github.io/TRELLIS.3/"
+            ],
+            [
+              "코드",
+              "https://github.com/microsoft/TRELLIS.3"
+            ],
+            [
+              "논문",
+              "https://arxiv.org/abs/2612.49085"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51148915"
+            ]
+          ]
+        ],
+        [
+          "DeepSeek Harness: 세션 삭제 범위를 하위 작업까지 확장",
+          "공식 사전 릴리스",
+          "1/1 09:59 UTC · 18:59 KST",
+          "361c7c0",
+          "이제 세션을 지우면 연결된 하위 에이전트와 보조 대화, 예약 작업도 정리한다.",
+          "예약 작업을 포함하는 에이전트의 세션 종료 범위를 검토할 수 있다.",
+          [
+            [
+              "원문",
+              "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2"
+            ]
+          ]
+        ],
+        [
+          "Abacus.AI DIAL: 요약 충실도를 내부 활성값 조정으로 바꾼다",
+          "개발사 발표",
+          "1/1 원문",
+          "요약 평가",
+          "DIAL은 내부 유닛별 조정값을 파일로 저장하고 강도를 정해 모델에 합치는 방식이다.",
+          "모델을 바꾸지 않고 특정 과제에서 조정 전후 오류율을 비교하는 사례다.",
+          [
+            [
+              "원문",
+              "https://huggingface.co/blog/abacusai/introducing-dial"
+            ]
+          ]
+        ]
+      ],
+      "note": "새 릴리스와 뒤늦게 주목받은 연구 공개를 분리했다."
+    },
+    {
+      "id": "papers",
+      "label": "AI·컴퓨터과학 최신 논문",
+      "items": [
+        [
+          "Clio: 영상의 앞 장면을 압축해 뒀다가 필요한 순간에 꺼낸다",
+          "사전공개 · v1",
+          "12/31 18:56 UTC 제출",
+          "arXiv 2612.51179",
+          "모든 과거 프레임을 매번 비교하지 않고 구간별로 저장한 신경망의 기억을 선택해 읽는다.",
+          "같은 백본에서 과거 상태를 선택적으로 꺼내는 방식과 최신 상태만 갱신하는 방식의 차이를 비교했다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.51179v1"
+            ],
+            [
+              "논문 정보",
+              "https://arxiv.org/abs/2612.51179"
+            ]
+          ]
+        ],
+        [
+          "코딩 에이전트가 느린 이유: 토큰보다 긴 빌드·화면 확인 시간",
+          "사전공개 · v1",
+          "12/31 12:10 UTC 제출",
+          "arXiv 2612.50341",
+          "같은 편의점 3D 장면을 만드는 작업에서 도구 실행에만 22.75분이 걸렸다. 토큰이 빨리 나와도 장면 완성은 늦을 수 있다.",
+          "브라우저 기반 코드 생성에서 도구 대기와 추론 지연을 별도 계측해야 어떤 단계를 먼저 줄일지 보인다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.50341v1"
+            ],
+            [
+              "논문 정보",
+              "https://arxiv.org/abs/2612.50341"
+            ]
+          ]
+        ],
+        [
+          "SWE-Unship: 기능을 지우라는 요청도 코딩 에이전트가 지킬까",
+          "사전공개 · v1",
+          "12/31 16:50 UTC 제출",
+          "arXiv 2612.50871",
+          "기존 테스트가 계속 통과해도 사용자가 없애 달라고 한 동작이 남으면 실패로 봤다.",
+          "기능 철회 검사를 기존 기능의 회귀 검사와 따로 두면 이전 구현을 그대로 남기는 실패를 구별할 수 있다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.50871v1"
+            ],
+            [
+              "논문 정보",
+              "https://arxiv.org/abs/2612.50871"
+            ]
+          ]
+        ],
+        [
+          "Redis 시계열: 늦게 온 데이터의 비율보다 얼마나 깊이 끼워 넣는지가 중요하다",
+          "사전공개 · v1",
+          "12/31 04:07 UTC 제출",
+          "arXiv 2612.49741",
+          "뒤늦은 쓰기가 78%인 자전거 기록에서도 저장 형식을 바꾼 효과가 거의 없었다. 대부분 끝부분에 들어가서다.",
+          "늦은 쓰기 비율뿐 아니라 삽입 때 옮기는 표본 수와 조회 비용을 측정해야 레이아웃의 이득을 판별할 수 있다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.49741v1"
+            ],
+            [
+              "논문 정보",
+              "https://arxiv.org/abs/2612.49741"
+            ]
+          ]
+        ],
+        [
+          "code-vad: 17.9 KiB의 C 코드로 말하는 구간을 찾는다",
+          "사전공개 · v1",
+          "12/30 19:44 UTC 제출 · HN 1/2 05:54 KST",
+          "91점 · 댓글 21개",
+          "음성을 글자로 바꾸지 않고, 지금 대화 중인 사람이 말하는 순간인지만 10ms마다 판단한다.",
+          "전경 대화 검출기의 크기뿐 아니라 어떤 소리를 음성이 아닌 것으로 분류했는지가 성능 비교에 영향을 준다.",
+          [
+            [
+              "원문",
+              "https://arxiv.org/html/2612.49265v1"
+            ],
+            [
+              "논문 정보",
+              "https://arxiv.org/abs/2612.49265"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51152038"
+            ]
+          ]
+        ]
+      ],
+      "note": "사전공개 다섯 편의 전문과 표를 확인했다. 수치는 저자 보고값이다."
+    },
+    {
+      "id": "engineering",
+      "label": "기업 기술 블로그·발표",
+      "items": [
+        [
+          "셰이더 학습: 실행되는 코드와 주문대로 그린 장면을 따로 평가하기",
+          "Harness Hub · 개발팀 실험",
+          "1/1 원문",
+          "75장면 · 300시도/조건",
+          "바닷속 장면을 그리라는 요청에 거의 빈 파란 화면을 내도 실행 검사에서는 만점을 받을 수 있다. 개발진은 결과 화면까지 보상에 반영했다.",
+          "실행률이 가장 높은 모델과 모든 요구를 가장 자주 만족시킨 모델이 달랐다.",
+          [
+            [
+              "원문",
+              "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders"
+            ]
+          ]
+        ],
+        [
+          "토스뱅크 OCR: 문서가 적은데 왜 컨슈머 하나만 바빴을까?",
+          "토스 테크 · 운영 사례",
+          "12/28 원문",
+          "서류 등록 2종",
+          "서류가 적은데도 세 컨슈머 중 하나만 바빴다. 문서마다 다른 ID를 메시지 키로 지정한 뒤 요청이 세 파티션에 분산됐다.",
+          "소량 유입에서 대기 시간이 늘어날 때 추론 시간과 컨슈머별 분배 상태를 함께 확인할 이유를 보여 준다.",
+          [
+            [
+              "원문",
+              "https://toss.tech/article/paper-zero-6"
+            ]
+          ]
+        ]
+      ],
+      "note": "학습 점수와 실제 업무 성과는 무엇을 측정했을까?"
+    },
+    {
+      "id": "community",
+      "label": "Hacker News·개발자 커뮤니티",
+      "items": [
+        [
+          "localhost 앞에 이름을 붙이면 포트로만 나눌 때와 무엇이 다를까?",
+          "웹 개발",
+          "1/1 원문 · HN 1/1 21:46 KST",
+          "833점 · 댓글 191개",
+          "로컬에서 여러 서비스의 호스트명을 구분할 때 app.localhost처럼 이름을 나누는 방법이다.",
+          "개발 환경에서 브라우저와 다른 클라이언트의 해석 결과가 다를 때 어느 계층을 확인해야 하는지 드러난다.",
+          [
+            [
+              "원문",
+              "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+            ],
+            [
+              "RFC 6761",
+              "https://www.rfc-editor.org/rfc/rfc6761.html"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51146184"
+            ]
+          ]
+        ],
+        [
+          "OoOpsie: CPU가 순서를 바꿔 실행하고도 결과를 순서대로 확정하는 과정",
+          "Matt Godbolt · Show HN",
+          "1월 개발기 · HN 1/1 22:29 KST",
+          "126점 · 댓글 87개",
+          "브라우저에서 명령어가 입력을 기다리거나 앞선 명령을 추월하는 과정을 한 사이클씩 볼 수 있다.",
+          "입력을 기다리는 명령과 이미 실행했지만 아직 확정하지 못한 명령을 구별하는 교육 자료다.",
+          [
+            [
+              "원문",
+              "https://xania.org/202701/introducing-ooopsie"
+            ],
+            [
+              "시뮬레이터",
+              "https://ooopsie.dev/"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51146566"
+            ]
+          ]
+        ],
+        [
+          "DINO.mp4: 영상 디코더의 블록 계산으로 작은 신경망 실행하기",
+          "공개 구현",
+          "HN 게시 기준 · HN 1/2 00:29 KST",
+          "78점 · 댓글 6개",
+          "H.264의 가중 예측 연산으로 작은 비전 모델을 표현해 일반 FFmpeg 디코더로 실행한 실험이다.",
+          "영상 압축 형식의 참조 메모리와 연산으로 추론을 표현하는 방법을 공개했다.",
+          [
+            [
+              "원문",
+              "https://github.com/dimentary/dino-mp4"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51147777"
+            ]
+          ]
+        ],
+        [
+          "Yonder: 원격 테스트가 저장 직전 파일을 읽지 않게 하려면",
+          "Show HN · 원격 개발",
+          "HN 게시 기준 · HN 1/2 02:07 KST",
+          "11점 · 댓글 3개",
+          "로컬 변경을 SSH로 복제하고 원격 명령을 실행하기 전에 최신 변경이 전달될 때까지 기다린다.",
+          "단순 전송 속도와 명령이 어느 파일 버전을 읽는지의 문제를 나눠 다룬다.",
+          [
+            [
+              "원문",
+              "https://github.com/calebj0seph/yonder"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51148930"
+            ]
+          ]
+        ],
+        [
+          "Fil-C 후속: 폐기한 포인터 설계 세 가지가 남긴 제약",
+          "별도 설계 문서 · 후속",
+          "HN 게시 기준 · HN 1/2 05:03 KST",
+          "52점 · 댓글 2개",
+          "기존 발표에서 다룬 현재 구조 대신 Fil-C가 도중에 버린 세 가지 포인터 보호 방식의 실패 이유를 살폈다.",
+          "메모리 보호 방식의 호환성을 판단할 때 할당 시점의 타입 정보와 공용체 사용을 별도 조건으로 검토할 수 있다.",
+          [
+            [
+              "원문",
+              "https://fil-c.org/legacy_capability_models"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51151467"
+            ]
+          ]
+        ]
+      ],
+      "note": "1/2 08:40~08:41 KST Hacker News 공개 API 표본. 점수순이 아니다."
+    },
+    {
+      "id": "talks",
+      "label": "기술 세미나·컨퍼런스",
+      "items": [
+        [
+          "RP2040: CPU를 거치지 않고 패킷을 전달하는 두 단계 라우터",
+          "40C3 · Emil Altmann",
+          "12/29 22:05 CET",
+          "PIO · 16노드",
+          "Pico 16개를 연결한 실험에서 부팅 후 패킷의 경로 선택과 출력 경쟁 조정을 프로그래머블 입출력 장치인 PIO에 맡겼다.",
+          "전송권을 가진 채 입력을 기다리는 동작이 왜 네트워크 전체 진행을 방해하는지 보여 준다.",
+          [
+            [
+              "원문",
+              "https://media.ccc.de/v/40c3-2970-routing-ohne-cpu-pio-am-limit"
+            ]
+          ]
+        ],
+        [
+          "광섬유로 두 시계가 같은 속도로 가는지 비교하는 법",
+          "40C3 · Felix Schneider",
+          "12/27 18:05 CET · HN 1/2 01:58 KST",
+          "10점 · 댓글 0개",
+          "현재 몇 시인지 맞추는 일과 서로 떨어진 시계가 같은 길이의 1초를 만드는지 비교하는 일은 다르다.",
+          "주파수 비교 결과를 읽을 때 수치만이 아니라 얼마 동안 평균한 값인지 함께 봐야 한다.",
+          [
+            [
+              "원문",
+              "https://media.ccc.de/v/40c3-2894-about-time-a-deep-dive-into-clock-comparisons-using-telecommunication-fibers"
+            ],
+            [
+              "HN 토론",
+              "https://news.ycombinator.com/item?id=51148814"
+            ]
+          ]
+        ]
+      ],
+      "note": "40C3 공식 발표 장면과 설명을 대조했다. 개념도는 자체 재구성이다."
+    }
+  ],
+  "reports": {
+    "Cloudflare R2: 서유럽에서 해외 버킷으로 가는 일부 요청 지연": {
+      "kr": "Cloudflare R2: 서유럽에서 해외 버킷으로 가는 일부 요청 지연",
+      "en": "Elevated R2 Latency",
+      "lead": "서유럽에서 북미 버킷으로 향하는 요청의 지연이 커졌다. 수정 적용 후에도 공식 상태는 관찰 중이다.",
+      "bg": "객체 저장소에 접속할 때 같은 서비스라도 요청 출발지와 버킷 위치가 다르면 영향도 다르다.",
+      "tech": [
+        "최초 공지는 서유럽에서 북미로 향하는 경로를 지목했다.",
+        "20:01 UTC 업데이트에서 북미와 아시아·태평양 여러 경로가 개선됐지만 북미·싱가포르 일부 요청은 여전히 느렸다."
+      ],
+      "evidence": "1/1 20:36 UTC(1/2 05:36 KST) 수정 적용 후 Monitoring으로 전환했다.",
+      "value": "R2 응답 시간을 해석할 때 전체 평균과 문제가 발생한 지역 쌍의 지연을 구분할 근거다.",
+      "value_basis": "Cloudflare 타임라인 17:12·20:01·20:36 UTC",
+      "limits": "구체적 원인과 지연 분포는 미공개다. 수정 적용이 모든 경로의 복구 확인은 아니다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "reviewed_against_primary": true
+    },
+    "Gandi: 사이트가 열려도 호스팅 관리 기능은 별개다": {
+      "kr": "Gandi: 사이트가 열려도 호스팅 관리 기능은 별개다",
+      "en": "Ongoing Service Incident",
+      "lead": "Gandi는 웹사이트와 사설망은 정상 동작할 것으로 보지만 호스팅 관리 기능 일부는 여전히 사용할 수 없다고 밝혔다.",
+      "bg": "호스팅된 서비스의 동작과 운영자가 자원을 제어하는 기능이 서로 다른 상태였다.",
+      "tech": [
+        "긴급 콘솔과 SFTP, 관리 화면의 생성·갱신·가상 호스트 관리, 지표 조회가 영향을 받았다.",
+        "사업자는 만료 예정 VM을 자동 연장했다고 설명했다."
+      ],
+      "evidence": "17:39 UTC에 보안 강화를 위한 예방 정비 공지도 별도로 올라왔다.",
+      "value": "서비스 점검 시 접속 시험만으로는 관리 작업의 복구 여부를 판정할 수 없다.",
+      "value_basis": "Gandi 장애 이력과 별도 emergency maintenance 공지",
+      "limits": "두 공지의 인과관계나 침해·유출 여부는 확인하지 못했다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "Gandi.net outage, looks to be a security incident",
+        "source": "https://news.ycombinator.com/item?id=51153254",
+        "points": "10점 · 댓글 3개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "zapu",
+            "며칠간 서비스 불안정이 있었다며 보안 정비 공지를 인용했다."
+          ],
+          [
+            "chemodax",
+            "호스팅 인프라와 관련한 안내 메일을 받았다고 전했다. 메일 진위는 별도로 확인되지 않았다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "Vim 보안 권고: 파일 안의 편집기 설정을 읽는 경로 수정": {
+      "kr": "Vim 보안 권고: 파일 안의 편집기 설정을 읽는 경로 수정",
+      "en": "Arbitrary Command Execution via Key Codes Set from a Modeline in Vim < 9.2.1608",
+      "lead": "Vim은 파일에 들어 있는 편집 설정을 처리할 때 명령 실행 위험이 발생하는 문제를 수정했다.",
+      "bg": "모델라인은 문서별 편집 옵션을 지정한다. 파일에서 불러온 설정에는 사용자가 직접 입력하는 설정보다 강한 제한이 필요하다.",
+      "tech": [
+        "공식 권고는 허용된 옵션을 검사하는 규칙이 일부 항목에 일관되게 적용되지 않았다고 설명한다.",
+        "영향 버전은 9.2.1608 미만이며 배포판 사용자는 해당 수정의 백포트 여부도 확인해야 한다."
+      ],
+      "evidence": "GHSA-f7c2-f595-5frh는 CVE-2026-160591을 High로 분류하고 v9.2.1608을 수정 버전으로 명시한다.",
+      "value": "설정 제한만 믿기보다 설치된 Vim 패키지에 수정이 포함됐는지 확인하는 기준이다.",
+      "value_basis": "Vim 공식 권고의 Affected versions·Patched versions 및 Summary",
+      "limits": "다른 편집기의 영향이나 실제 피해 규모는 확인하지 않았다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "source": "https://news.ycombinator.com/item?id=51092557",
+        "points": "40점 · 댓글 7개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "adrianstoll",
+            "이전 문제 이후 모델라인을 꺼 두었다고 말했다."
+          ],
+          [
+            "arcanemachiner",
+            "Neovim도 영향을 받는지 물었다. 해당 권고로는 판단할 수 없다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "장난감 전화기 펌웨어: 통신 코드와 실제 송신을 구분한 사례": {
+      "kr": "장난감 전화기 펌웨어: 통신 코드와 실제 송신을 구분한 사례",
+      "en": "A Toy Phone That Knows How to Phone Home",
+      "lead": "PH05 장난감의 펌웨어에서 가입자 식별 정보를 보고하고 문자 전송 지시를 받는 코드가 발견됐다. 이 장난감에서 실제 송신은 확인되지 않았다.",
+      "bg": "여러 제품이 같은 소프트웨어 기반을 사용하면 판매 기능과 내장 코드의 범위가 다를 수 있다.",
+      "tech": [
+        "연구자는 다른 전화기 5종의 펌웨어에서도 관련 프로그램을 찾았다고 보고했다.",
+        "검토한 장난감에서는 연결 방법을 찾지 못했다. 서버 이름 조회만으로는 요청한 장치를 알 수 없다."
+      ],
+      "evidence": "12/29~31 해당 모델을 조사한 저자의 기록이다. AI를 활용한 분석이라고 명시했다.",
+      "value": "펌웨어에서 통신 기능을 찾는 것과 해당 기기에서 네트워크 전송을 입증하는 것은 다른 검증 단계다.",
+      "value_basis": "원문의 Inside the phone·What it means for other devices·DNS 부록",
+      "limits": "기능의 의도, 조회 주체, 실제 개인정보 송신을 확정할 수 없다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "source": "https://news.ycombinator.com/item?id=51144190",
+        "points": "331점 · 댓글 112개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "ChrisMarshallNY",
+            "다른 제품의 소프트웨어를 재사용하면서 함께 들어왔을 가능성에 동의했다."
+          ],
+          [
+            "nine_k",
+            "비상 모드 처리 코드의 잔재라는 다른 추측을 제시했다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "TRELLIS.3: 컵 전체를 다시 만들지 않고 손잡이만 고친다": {
+      "kr": "TRELLIS.3: 컵 전체를 다시 만들지 않고 손잡이만 고친다",
+      "en": "TRELLIS.3: A Unified 3D Generation Model for the Agent Era",
+      "lead": "새 형상 생성과 국소 편집을 같은 질문으로 바꿨다. 어느 영역을 다시 만들고, 주변에서 어떤 표면을 이어받을 것인가?",
+      "bg": "완성된 형상의 일부만 바꾸려면 그대로 둘 부분과 다시 생성할 경계를 구분해야 한다.",
+      "tech": [
+        "격자를 16³ 복셀 블록으로 나눠 쓸 영역을 고른다. 인접한 컵 벽은 손잡이가 닿을 면을 정하는 입력이 된다.",
+        "각 복셀 중심에서 가장 가까운 표면까지의 변위를 표현하고 별도 3D VAE 없이 흐름 매칭으로 형상을 생성한다."
+      ],
+      "evidence": "공식 저장소는 동일 물체의 참조 이미지 최대 8장과 형상 추론 코드를 설명한다. 사전학습 가중치 공개는 승인이 필요하다고 명시했다.",
+      "value": "손잡이 교체와 독립 부품 생성에서 주변 표면을 연결할지 여부를 다르게 지정할 수 있다.",
+      "value_basis": "프로젝트의 Unified Target-Domain Generation 컵 예시와 README Pretrained Weights",
+      "limits": "코드 공개와 가중치 배포는 다르다. 데모의 형상 품질이나 추론 비용은 재현하지 않았다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "TRELLIS.3",
+        "source": "https://news.ycombinator.com/item?id=51148915",
+        "points": "617점 · 댓글 207개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "gligorot",
+            "이전에는 머리와 몸을 별도 생성해 붙였다며 반복 수정에 관심을 보였다."
+          ],
+          [
+            "kodefreeze",
+            "멀리서 좋아 보여도 폴리곤 수와 형태 때문에 후처리가 필요한 경우가 있다고 지적했다."
+          ]
+        ]
+      },
+      "diagram": [
+        "참조 이미지·문장",
+        "수정 영역과 인접 형상 지정",
+        "표면 변위 생성",
+        "결과를 다음 편집에 사용"
+      ],
+      "reviewed_against_primary": true
+    },
+    "DeepSeek Harness: 세션 삭제 범위를 하위 작업까지 확장": {
+      "kr": "DeepSeek Harness: 세션 삭제 범위를 하위 작업까지 확장",
+      "en": "DeepSeek Harness v0.4.1-alpha.2",
+      "lead": "이제 세션을 지우면 연결된 하위 에이전트와 보조 대화, 예약 작업도 정리한다.",
+      "bg": "세션 화면에서 대화를 삭제하는 것만으로는 별도 실행 예약이 남았는지 알기 어렵다.",
+      "tech": [
+        "연결된 작업도 함께 정리하도록 삭제 단위를 명시했다.",
+        "웹 검색에 텍스트·이미지 기반 이미지 검색과 썸네일을 추가했다. MCP 서버 안내문이 길 때 연결이 실패하던 문제도 수정했다."
+      ],
+      "evidence": "태그 dsh-v0.4.1-alpha.2의 변경 내역이다. 사이드바 편집·저장은 UTF-8 파일에 한정된다.",
+      "value": "예약 작업을 포함하는 에이전트의 세션 종료 범위를 검토할 수 있다.",
+      "value_basis": "공식 릴리스 新增功能·问题修复",
+      "limits": "알파 버전이다. 외부 서비스 데이터 삭제나 모든 작업의 원자적 취소까지 보장한다는 뜻은 아니다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "reviewed_against_primary": true
+    },
+    "Abacus.AI DIAL: 요약 충실도를 내부 활성값 조정으로 바꾼다": {
+      "kr": "Abacus.AI DIAL: 요약 충실도를 내부 활성값 조정으로 바꾼다",
+      "en": "Introducing DIAL: One Small File, One New Skill",
+      "lead": "DIAL은 내부 유닛별 조정값을 파일로 저장하고 강도를 정해 모델에 합치는 방식이다.",
+      "bg": "원문에 없는 사실을 요약에 넣는 오류와 모르는 질문에 답하는 오류는 서로 다른 평가가 필요하다.",
+      "tech": [
+        "모델 구조와 토크나이저를 유지하고 유닛별 강도 조절값을 가중치에 병합한다.",
+        "조정값 파일 크기와 해당 파일을 적용할 기본 모델의 크기는 다르다."
+      ],
+      "evidence": "발표자는 Vectara 요약 평가에서 Llama 3.3 70B의 환각률이 4.1%에서 1.7%로 낮아졌다고 보고했다.",
+      "value": "모델을 바꾸지 않고 특정 과제에서 조정 전후 오류율을 비교하는 사례다.",
+      "value_basis": "What is a DIAL? 및 What the released DIALs do의 Faithful summaries 행",
+      "limits": "개발사 자체 발표다. 다른 능력 보존, 실행 속도, 현재 외부 순위까지 독립 검증하지 않았다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "reviewed_against_primary": true
+    },
+    "Clio: 영상의 앞 장면을 압축해 뒀다가 필요한 순간에 꺼낸다": {
+      "kr": "Clio: 영상의 앞 장면을 압축해 뒀다가 필요한 순간에 꺼낸다",
+      "en": "Clio: Long Video Generation with Memory Caching",
+      "lead": "모든 과거 프레임을 매번 비교하지 않고 구간별로 저장한 신경망의 기억을 선택해 읽는다.",
+      "bg": "StreamingT2V는 짧은 구간을 이어 가며 장·단기 정보를 이용한다. 반면 하나의 최신 기억만 갱신하면 먼 과거의 정보가 덮일 수 있다. Clio는 갱신 과정의 중간 상태도 보존한다.",
+      "tech": [
+        "CogVideoX1.5-5B의 어텐션은 구간 안에서 처리하고, 장기 정보는 생성 중 파라미터가 바뀌는 Titans 계열 신경망에 기록한다.",
+        "구간이 끝날 때 기억의 파라미터와 검색용 요약을 저장한다. 현재 토큰과 관련된 기록만 골라 온라인 기억과 함께 사용한다. 원본 프레임을 통째로 쌓는 구조와 다르다."
+      ],
+      "evidence": "HTML v1 전문 기준 · §3 Memory Caching·Sparse retrieval, §4 표 1·2, §5 및 부록 A",
+      "value": "같은 백본에서 과거 상태를 선택적으로 꺼내는 방식과 최신 상태만 갱신하는 방식의 차이를 비교했다.",
+      "value_basis": "§3 Memory Caching·Sparse retrieval, §4 표 1·2, §5 및 부록 A",
+      "limits": "피사체 점수는 프레임 특징 유사도다. 인물의 감정선이나 장편 서사를 평가한 값은 아니다. 저장 구간이 늘면 캐시도 커진다.",
+      "verification": "arXiv v1 HTML 전문의 방법·실험·결론과 결과표를 비교했다. 저자 보고값이며 재현 실험은 하지 않았다.",
+      "diagram": [
+        "구간 내 어텐션",
+        "구간 끝 기억 저장",
+        "현재 토큰으로 과거 기억 선택",
+        "다음 표현에 통합"
+      ],
+      "setup": "다른 기억 모듈보다 피사체가 덜 바뀌는지 TTT·DeltaNet·Titans*와 비교했다. VBench-Long은 프롬프트 946개에 각 5개 시드, 약 1분·24fps·720×480. 다른 벤치마크인 LoCoT2V로 시간 품질도 평가했다. 장비는 48GB A6000 네 장이다.",
+      "results": "VBench-Long 총점은 Titans* 82.83에서 Clio 83.21, 피사체 일관성은 97.03에서 97.54로 올랐다. LoCoT2V 시간 품질은 각각 72.37과 73.82였다.",
+      "full_text_verified": true,
+      "reviewed_against_primary": true
+    },
+    "코딩 에이전트가 느린 이유: 토큰보다 긴 빌드·화면 확인 시간": {
+      "kr": "코딩 에이전트가 느린 이유: 토큰보다 긴 빌드·화면 확인 시간",
+      "en": "Fast Tokens, Slow Agents: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents",
+      "lead": "같은 편의점 3D 장면을 만드는 작업에서 도구 실행에만 22.75분이 걸렸다. 토큰이 빨리 나와도 장면 완성은 늦을 수 있다.",
+      "bg": "기존 코드·브라우저 벤치마크가 목표 달성 여부를 본다면, 이 연구는 시각 피드백을 쓰는 작업에서 생성 속도를 올린 뒤 무엇을 기다리는지 분해했다.",
+      "tech": [
+        "첫 토큰까지의 대기(TTFT), 이후 생성, 보조 작업 대기, 로컬 도구 시간을 나눴다. 화면이 반복 첨부될 때의 캐시 재사용도 살폈다.",
+        "Vite의 변경 모듈 교체(HMR)와 지속 실행 브라우저로 전체 재빌드와 재시작을 줄였다. 서버 쪽은 이미지 전처리 캐시 등도 바꿨다."
+      ],
+      "evidence": "HTML v1 전문 기준 · §2 시간 분해, §3 표 3, §5~6 표 5, §7 위협 요인",
+      "value": "브라우저 기반 코드 생성에서 도구 대기와 추론 지연을 별도 계측해야 어떤 단계를 먼저 줄일지 보인다.",
+      "value_basis": "§2 시간 분해, §3 표 3, §5~6 표 5, §7 위협 요인",
+      "limits": "여러 설정과 호출 수가 함께 달라졌다. 차이 전부를 HMR 효과로 볼 수 없고 조건별 반복이 적다. 작동 검사가 미적 품질의 동등성을 보장하지 않는다.",
+      "verification": "arXiv v1 HTML 전문의 방법·실험·결론과 결과표를 비교했다. 저자 보고값이며 재현 실험은 하지 않았다.",
+      "diagram": [
+        "코드 수정",
+        "빌드 또는 모듈 교체",
+        "브라우저 화면 검사",
+        "모델에 피드백"
+      ],
+      "setup": "DeepSeek-V4.1-Flash와 GPU 8장의 SGLang 서버를 썼다. 21회에 걸친 도구 변경 기록 외에 50·250토큰/초와 기본 속도 조건을 비교했다. WebGL 검사로 결과물이 작동하는지도 확인했다.",
+      "results": "편의점 과제에서 기존 도구 구성은 40.10분 중 로컬 도구 22.75분, 사전 가동한 HMR 구성은 9.88분 중 4.95분이었다. 반면 트램 과제에서는 별도 구성 없는 실행이 16.77분, HMR이 18.79분이었다.",
+      "full_text_verified": true,
+      "reviewed_against_primary": true
+    },
+    "SWE-Unship: 기능을 지우라는 요청도 코딩 에이전트가 지킬까": {
+      "kr": "SWE-Unship: 기능을 지우라는 요청도 코딩 에이전트가 지킬까",
+      "en": "SWE-Unship: When Passing Tests Should Fail",
+      "lead": "기존 테스트가 계속 통과해도 사용자가 없애 달라고 한 동작이 남으면 실패로 봤다.",
+      "bg": "SWE-bench 같은 이슈 해결 과제에서 더 나아가, 직전에 구현한 요구를 사용자가 철회하는 상황을 평가했다.",
+      "tech": [
+        "이전 대화와 작업 공간을 유지한 채 같은 에이전트가 자기 코드를 수정한다. 모든 라운드의 검사를 통과해야 성공이다.",
+        "폐기한 기능이 더는 작동하지 않는지, 이웃 기능이 보존되는지, 요청한 추가 기능이 생겼는지를 분리한 진단도 제공한다."
+      ],
+      "evidence": "HTML v1 전문 기준 · §2~3 과제 구성·진단, §2 표 2, §4 표 3~4와 조건부 실패 분석, §5 기존 연구",
+      "value": "기능 철회 검사를 기존 기능의 회귀 검사와 따로 두면 이전 구현을 그대로 남기는 실패를 구별할 수 있다.",
+      "value_basis": "§2~3 과제 구성·진단, §2 표 2, §4 표 3~4와 조건부 실패 분석, §5 기존 연구",
+      "limits": "두 집단은 첫 라운드 난도도 달랐다. 성공률 차이 전체를 기능 추가의 인과효과로 볼 수 없다. 장기 과제도 15개뿐이다.",
+      "verification": "arXiv v1 HTML 전문의 방법·실험·결론과 결과표를 비교했다. 저자 보고값이며 재현 실험은 하지 않았다.",
+      "diagram": [
+        "기능 구현",
+        "변경 요청",
+        "폐기·보존·추가 검사",
+        "전 단계 성공 판정"
+      ],
+      "setup": "11개 언어 160과제, 모델 13개, 과제별 4회 시도. 두 라운드 과제 145개 중 삭제만 71개, 삭제와 추가를 함께 하는 과제 74개다. Claude Code와 Codex에서 요청 유형에 따른 차이를 살폈다.",
+      "results": "Claude Code의 두 라운드 과제에서 평균 1회 성공률은 삭제만 43.2%, 복합 변경 29.7%다. 첫 단계가 성공한 시도에서도 다음 단계 실패율이 각각 21.4%, 27.3%였다. 6~24라운드 15과제는 Claude Code에서 성공한 모델이 없었다.",
+      "full_text_verified": true,
+      "reviewed_against_primary": true
+    },
+    "Redis 시계열: 늦게 온 데이터의 비율보다 얼마나 깊이 끼워 넣는지가 중요하다": {
+      "kr": "Redis 시계열: 늦게 온 데이터의 비율보다 얼마나 깊이 끼워 넣는지가 중요하다",
+      "en": "Mutable Chunk Layouts for Time-Series Backfill: An Experimental Study",
+      "lead": "뒤늦은 쓰기가 78%인 자전거 기록에서도 저장 형식을 바꾼 효과가 거의 없었다. 대부분 끝부분에 들어가서다.",
+      "bg": "정렬 배열은 삽입 지점 뒤를 밀어야 한다. 연구팀은 원형 블록 정렬 연구를 Redis 청크에 적용하고 간접 인덱스 방식도 같은 조건에서 비교했다.",
+      "tech": [
+        "연속 배열은 시간과 값을 함께 옮기고 슬롯 방식은 짧은 식별자를 옮긴다. 회전 방식은 원형 블록 경계에서 밀려난 표본을 전달한다.",
+        "이동량을 재되 버퍼 확장·청크 분할·조회에 드는 비용은 일반 삽입과 구분했다."
+      ],
+      "evidence": "HTML v1 전문 기준 · §2~5 배치와 통제, 표 4·6·8, §10~11",
+      "value": "늦은 쓰기 비율뿐 아니라 삽입 때 옮기는 표본 수와 조회 비용을 측정해야 레이아웃의 이득을 판별할 수 있다.",
+      "value_basis": "§2~5 배치와 통제, 표 4·6·8, §10~11",
+      "limits": "하드웨어별 한 환경에서 측정했고 시스템·할당자도 달라 CPU 차이로 해석할 수 없다. 모든 Redis 배포의 개선율이 아니다.",
+      "verification": "arXiv v1 HTML 전문의 방법·실험·결론과 결과표를 비교했다. 저자 보고값이며 재현 실험은 하지 않았다.",
+      "diagram": [
+        "과거 시각 도착",
+        "정렬 위치 확인",
+        "표본·슬롯·블록 이동",
+        "쓰기량과 조회 시간 비교"
+      ],
+      "setup": "M2 Pro 32GB의 로컬 Redis에서 영속성을 끄고 같은 할당 정책과 청크 예산으로 해양 관측 자료 두 건 및 Citi Bike 완료 순서를 재생했다. 256 KiB 청크의 일부 조건은 Linux Xeon에서도 검증했다.",
+      "results": "M2 Pro, 256 KiB, 쓰기 전용 Ocean II에서 연속 배열은 초당 31.68만 건, 회전 방식은 56.46만 건, 슬롯 방식은 59.51만 건이었다. Citi Bike에서는 각각 63.33만·63.09만·62.33만 건이다. Linux Ocean II에서 회전 방식의 짝비교 개선 중앙값은 41.8%였다.",
+      "full_text_verified": true,
+      "reviewed_against_primary": true
+    },
+    "code-vad: 17.9 KiB의 C 코드로 말하는 구간을 찾는다": {
+      "kr": "code-vad: 17.9 KiB의 C 코드로 말하는 구간을 찾는다",
+      "en": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+      "lead": "음성을 글자로 바꾸지 않고, 지금 대화 중인 사람이 말하는 순간인지만 10ms마다 판단한다.",
+      "bg": "기존 에너지 문턱과 통계 기반 검출에서 출발해 신경망 기반 Silero·TEN과 비교했다. 음성이 들리는 모든 상황이 아니라 전경의 대화를 찾는 것이 목표다.",
+      "tech": [
+        "16kHz 입력에서 음향 단서를 뽑고 8차원으로 투영한다. 13개 부류의 가우스 분포를 이용한 이차 판별기로 점수를 계산한다.",
+        "두 상태의 은닉 마르코프 모델로 시간 흐름을 반영한다. 신경망은 없지만 학습한 통계 파라미터가 857개 있다."
+      ],
+      "evidence": "HTML v1 전문 기준 · §2~3 검출 구조, §5 표 4·5, §6~7 한계",
+      "value": "전경 대화 검출기의 크기뿐 아니라 어떤 소리를 음성이 아닌 것으로 분류했는지가 성능 비교에 영향을 준다.",
+      "value_basis": "§2~3 검출 구조, §5 표 4·5, §6~7 한계",
+      "limits": "17.9 KiB는 심벌 제거 후 라이브러리 크기다. 별도 상태 버퍼가 필요하다. 개발셋 수치이며 복잡한 실환경에서 우위를 보장하지 않는다.",
+      "verification": "arXiv v1 HTML 전문의 방법·실험·결론과 결과표를 비교했다. 저자 보고값이며 재현 실험은 하지 않았다.",
+      "hn": {
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "source": "https://news.ycombinator.com/item?id=51152038",
+        "points": "91점 · 댓글 21개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "ytxm",
+            "개인 보유 데이터에서 Silero와 대략 비슷했다고 전했다."
+          ],
+          [
+            "jstanley",
+            "발화 검출이지 음성 받아쓰기가 아니라고 강조했다."
+          ]
+        ]
+      },
+      "diagram": [
+        "10ms 입력",
+        "음향 특징 투영",
+        "통계 판별",
+        "발화 상태 추적"
+      ],
+      "setup": "개발용 기본 평가 73개 클립에서 ROC 곡선 아래 면적(AUC)과 미탐률 5%일 때 오탐률을 비교했다. 노래 제외 또는 여러 사람의 말소리 포함 조건으로 판정 기준에 따른 변화를 점검했다.",
+      "results": "기본 AUC는 code-vad 0.9764, Silero v5 0.9684, 오탐률은 7.77%와 8.87%였다. 노래를 빼면 오탐률이 7.71%와 6.60%로 역전됐다.",
+      "full_text_verified": true,
+      "reviewed_against_primary": true
+    },
+    "셰이더 학습: 실행되는 코드와 주문대로 그린 장면을 따로 평가하기": {
+      "kr": "셰이더 학습: 실행되는 코드와 주문대로 그린 장면을 따로 평가하기",
+      "en": "Teaching Inkling-2-Mini to write shaders for animation using reinforcement learning",
+      "lead": "바닷속 장면을 그리라는 요청에 거의 빈 파란 화면을 내도 실행 검사에서는 만점을 받을 수 있다. 개발진은 결과 화면까지 보상에 반영했다.",
+      "bg": "4초 애니메이션을 만드는 GLSL 프래그먼트 셰이더는 시간과 픽셀 위치에 따라 색을 계산한다. 컴파일 성공 여부로는 물체 개수나 위치를 검사할 수 없다.",
+      "tech": [
+        "Inkling-2-Mini가 작성한 프로그램이 실행돼야 점수를 준다. 이후 요구 항목 점수와 후보 간 비교 승률에 각각 절반의 가중치를 준다.",
+        "Natural Scenes Shader Hard 시험 장면 75개에서 장면당 네 번, 실패까지 300번의 시도를 집계했다."
+      ],
+      "evidence": "기본 모델에서 결합 보상 모델로 바꾸자 실행률 54%→96%, 전 항목 통과율 34%→62%였다. 목록만 학습하면 각각 98%와 56%였다.",
+      "value": "실행률이 가장 높은 모델과 모든 요구를 가장 자주 만족시킨 모델이 달랐다.",
+      "value_basis": "Did the comparisons help? 실험표와 판정 보정 단락",
+      "limits": "비교군의 배치 크기와 학습 길이가 다르다. 판정기가 혼동한 회전 방향은 사후에 뺐다. 포함 시 전 항목 통과율은 29%→51%다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "diagram": [
+        "장면 설명",
+        "셰이더 생성·실행",
+        "체크리스트와 후보 비교",
+        "강화학습 보상"
+      ],
+      "reviewed_against_primary": true
+    },
+    "토스뱅크 OCR: 문서가 적은데 왜 컨슈머 하나만 바빴을까?": {
+      "kr": "토스뱅크 OCR: 문서가 적은데 왜 컨슈머 하나만 바빴을까?",
+      "en": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+      "lead": "서류가 적은데도 세 컨슈머 중 하나만 바빴다. 문서마다 다른 ID를 메시지 키로 지정한 뒤 요청이 세 파티션에 분산됐다.",
+      "bg": "수십 장의 문서는 처리에 수십 초가 걸릴 수 있다. 동기 요청 대신 Kafka에 작업을 넣고 결과도 메시지로 돌려줬다.",
+      "tech": [
+        "페이지 분류, 필드 검출, 글자 검출과 인식, 후처리 순으로 값을 뽑는다. 정형 서식은 규칙으로, 비정형은 LLM으로 보정하고 불확실하면 사람이 입력한다.",
+        "전·후처리는 CPU 컨슈머, GPU 추론은 Triton에 맡긴다. 키가 없을 때 한 묶음이 차기까지 요청이 한 파티션에 머문 것이 지연 원인이었다."
+      ],
+      "evidence": "OCR 적용 후 두 업무의 등록 시간이 각각 58%, 36% 줄었다고 보고했다. 이는 파티션 키 변경만의 절감률이 아니다.",
+      "value": "소량 유입에서 대기 시간이 늘어날 때 추론 시간과 컨슈머별 분배 상태를 함께 확인할 이유를 보여 준다.",
+      "value_basis": "모델 다섯 단계·동기 API 대신 Kafka 컨슈머·모델 서버와 GPU·운영 결과",
+      "limits": "문서 형식과 업무별 자동화 범위가 다르다. 모든 업무의 절감률로 일반화할 수 없다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "diagram": [
+        "문서 ID로 분배",
+        "CPU 전처리",
+        "Triton 추론",
+        "후처리·사람 검토"
+      ],
+      "reviewed_against_primary": true
+    },
+    "localhost 앞에 이름을 붙이면 포트로만 나눌 때와 무엇이 다를까?": {
+      "kr": "localhost 앞에 이름을 붙이면 포트로만 나눌 때와 무엇이 다를까?",
+      "en": "localhost has automatic subdomains",
+      "lead": "로컬에서 여러 서비스의 호스트명을 구분할 때 app.localhost처럼 이름을 나누는 방법이다.",
+      "bg": "포트만 다르게 쓰면 출처는 달라도 호스트는 같다. 로컬 환경에서 호스트별 동작을 확인하려면 다른 이름이 필요하다.",
+      "tech": [
+        "RFC 6761 §6.3은 localhost와 그 하위 이름을 특수 용도로 정의한다.",
+        "이름 해석 라이브러리는 주소 질의에 해당 IP 버전의 루프백을 반환하도록 권고된다. 프로그램이 직접 처리할 수도 있다."
+      ],
+      "evidence": "글은 중첩된 하위 이름을 예로 든다. 표준은 애플리케이션과 이름 해석 계층을 구분한다.",
+      "value": "개발 환경에서 브라우저와 다른 클라이언트의 해석 결과가 다를 때 어느 계층을 확인해야 하는지 드러난다.",
+      "value_basis": "원문 예시 및 RFC 6761 §6.3 항목 1~3",
+      "limits": "모든 OS와 클라이언트에서 동일하게 작동하는 것은 아니다. 자동 포트 배정이나 실제 TLS 연결을 뜻하지 않는다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "localhost has automatic subdomains",
+        "source": "https://news.ycombinator.com/item?id=51146184",
+        "points": "833점 · 댓글 191개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "PhilipRoman",
+            "포트만 바꾸면 쿠키가 공유되는 문제가 있어 호스트 구분이 유용하다고 봤다."
+          ],
+          [
+            "klkvsk",
+            "브라우저가 처리한 결과를 운영체제 전체의 동작으로 보면 안 된다고 지적했다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "OoOpsie: CPU가 순서를 바꿔 실행하고도 결과를 순서대로 확정하는 과정": {
+      "kr": "OoOpsie: CPU가 순서를 바꿔 실행하고도 결과를 순서대로 확정하는 과정",
+      "en": "Introducing OoOpsie",
+      "lead": "브라우저에서 명령어가 입력을 기다리거나 앞선 명령을 추월하는 과정을 한 사이클씩 볼 수 있다.",
+      "bg": "프로그램에 적힌 순서와 연산 장치가 실제 일을 시작하는 순서는 다를 수 있다.",
+      "tech": [
+        "스케줄러는 입력이 준비된 연산을 먼저 실행하고 결과는 원래 명령 순서대로 확정한다.",
+        "분기 예측이 틀리면 잘못된 경로에서 미리 수행한 작업을 버린다. 화면에서 이 명령들을 구분해 보여 준다."
+      ],
+      "evidence": "제작자의 설명과 시뮬레이터의 파이프라인 및 레지스터 대응표 안내를 대조했다.",
+      "value": "입력을 기다리는 명령과 이미 실행했지만 아직 확정하지 못한 명령을 구별하는 교육 자료다.",
+      "value_basis": "What it shows·시뮬레이터 Cycle by cycle",
+      "limits": "실제 프로세서의 측정치가 아니다. 특정 CPU의 성능 검증에 쓸 수는 없다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "source": "https://news.ycombinator.com/item?id=51146566",
+        "points": "126점 · 댓글 87개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "nvme0n1p1",
+            "명령행 분석에는 llvm-mca도 있다고 소개했다."
+          ],
+          [
+            "MayeulC",
+            "비순차 실행을 알아도 휴대폰에서는 정보가 빽빽하다고 평가했다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "DINO.mp4: 영상 디코더의 블록 계산으로 작은 신경망 실행하기": {
+      "kr": "DINO.mp4: 영상 디코더의 블록 계산으로 작은 신경망 실행하기",
+      "en": "DINO.mp4",
+      "lead": "H.264의 가중 예측 연산으로 작은 비전 모델을 표현해 일반 FFmpeg 디코더로 실행한 실험이다.",
+      "bg": "영상 복원에 쓰이는 가중합과 범위 제한을 신경망의 작은 연산 단위로 활용했다.",
+      "tech": [
+        "참조 그림의 두 블록에 가중치와 오프셋을 적용하고 값을 제한한다. 움직임 벡터로 다음 입력을 지정한다.",
+        "DINOv3에서 증류한 합성곱 모델은 미리 양자화했다. 추적 예제에서는 첫 프레임 마스크로 분류 가중치 32개만 갱신한다."
+      ],
+      "evidence": "제작자는 첫 프레임 뒤 159프레임에서 늑대를 추적했다고 보고했다. 깊이 출력은 상대값이다.",
+      "value": "영상 압축 형식의 참조 메모리와 연산으로 추론을 표현하는 방법을 공개했다.",
+      "value_basis": "README How can a video decoder train anything?·추적 예제",
+      "limits": "일반 추론 엔진보다 빠르다는 자료는 아니다. 중간 프레임이 심하게 깜박이므로 원본 MP4는 재생하지 않는 편이 안전하다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "DINO.mp4: A tiny vision model compiled to H.264",
+        "source": "https://news.ycombinator.com/item?id=51147777",
+        "points": "78점 · 댓글 6개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "7dare",
+            "상대 깊이 결과가 그럴듯한지 넘어 정량적으로 어떻게 평가할지 물었다."
+          ],
+          [
+            "vchen84",
+            "많은 중간 그림을 디코딩하는 데 걸리는 시간을 질문했다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "Yonder: 원격 테스트가 저장 직전 파일을 읽지 않게 하려면": {
+      "kr": "Yonder: 원격 테스트가 저장 직전 파일을 읽지 않게 하려면",
+      "en": "Yonder",
+      "lead": "로컬 변경을 SSH로 복제하고 원격 명령을 실행하기 전에 최신 변경이 전달될 때까지 기다린다.",
+      "bg": "저장 직후 테스트를 시작하면 파일이 도착하기 전의 코드가 실행될 수 있다.",
+      "tech": [
+        "큰 파일은 달라진 부분만 전송하고 큰 전송에는 여러 SSH 연결을 쓴다.",
+        "파일이 전부 도착한 뒤 기존 파일을 바꾼다. exec는 실행 전에 동기화를 기다리는 명령이다."
+      ],
+      "evidence": "제작자 테스트의 1Gbit/s·지연 200ms 조건에서 1.5GB 전송이 scp 대비 3배 빨랐다는 설명이다.",
+      "value": "단순 전송 속도와 명령이 어느 파일 버전을 읽는지의 문제를 나눠 다룬다.",
+      "value_basis": "README Fast·Run commands on up-to-date files·No half-written files",
+      "limits": "파일별 교체가 전체 디렉터리 트랜잭션이라는 뜻은 아니다. 속도는 자체 실험 조건에 한정된다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+        "source": "https://news.ycombinator.com/item?id=51148930",
+        "points": "11점 · 댓글 3개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "nxtfari",
+            "SSHFS와 무엇이 다른지 물었다."
+          ],
+          [
+            "linsomniac",
+            "연결이 없어도 작업을 이어 갈 수 있는 분산 파일 시스템에 기대했던 경험을 소개했다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "Fil-C 후속: 폐기한 포인터 설계 세 가지가 남긴 제약": {
+      "kr": "Fil-C 후속: 폐기한 포인터 설계 세 가지가 남긴 제약",
+      "en": "Fil-C’s Legacy Capability Models",
+      "lead": "기존 발표에서 다룬 현재 구조 대신 Fil-C가 도중에 버린 세 가지 포인터 보호 방식의 실패 이유를 살폈다.",
+      "bg": "C 프로그램은 포인터와 정수를 같은 메모리 위치에 번갈아 저장할 수 있다. 경계 정보만 붙여서는 이런 관행과 동시 접근을 모두 처리하기 어렵다.",
+      "tech": [
+        "PLUT은 경합 상황의 안전성이 문제였다. SideCaps는 할당 시 타입을 알아야 했고 실행 비용이 컸다.",
+        "MonoCaps는 저장된 값의 종류가 포인터와 정수 사이를 오가는 공용체를 처리하지 못했다. 이 제약이 InvisiCaps로의 전환 이유였다."
+      ],
+      "evidence": "작성자는 PLUT·SideCaps가 타입별 힙을, MonoCaps·InvisiCaps가 가비지 컬렉션을 사용한다고 비교한다.",
+      "value": "메모리 보호 방식의 호환성을 판단할 때 할당 시점의 타입 정보와 공용체 사용을 별도 조건으로 검토할 수 있다.",
+      "value_basis": "개발자 문서 도입 비교·PLUT·SideCaps·MonoCaps",
+      "limits": "과거 설계 회고다. 제안 단계의 변형을 구현이나 벤치마크로 보지 않았다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "hn": {
+        "title": "Fil-C's Legacy Capability Models",
+        "source": "https://news.ycombinator.com/item?id=51151467",
+        "points": "52점 · 댓글 2개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "geraldog",
+            "PostgreSQL 이식 실험에서 initdb 완료까지 진행했다고 전했다."
+          ],
+          [
+            "bhoffman6",
+            "새 설계에서 보조 메모리 할당의 최악 조건이 얼마나 자주 나타나는지 물었다."
+          ]
+        ]
+      },
+      "reviewed_against_primary": true
+    },
+    "RP2040: CPU를 거치지 않고 패킷을 전달하는 두 단계 라우터": {
+      "kr": "RP2040: CPU를 거치지 않고 패킷을 전달하는 두 단계 라우터",
+      "en": "Routing ohne CPU – PIO am Limit",
+      "lead": "Pico 16개를 연결한 실험에서 부팅 후 패킷의 경로 선택과 출력 경쟁 조정을 프로그래머블 입출력 장치인 PIO에 맡겼다.",
+      "bg": "RP2040의 각 PIO 블록에는 네 상태 머신이 함께 쓰는 명령어 공간이 32개뿐이다. 여러 입력이 한 출력으로 갈 때 차례를 정해야 한다.",
+      "tech": [
+        "첫 단계는 패킷 전체를 버퍼에 받은 뒤 전송권을 요청한다. 다음 단계는 경로 토큰을 이용해 출력을 고른다.",
+        "인터럽트 플래그로 차례를 넘긴다. 대기 중인 수신기가 전송권을 놓지 않으면 뒤쪽 노드까지 막힐 수 있다."
+      ],
+      "evidence": "발표자는 방향성이 있는 4차원 하이퍼큐브에서 시험했다. 20분 화면에서 네 입력 상태 머신이 한 출력 단계에 모인다.",
+      "value": "전송권을 가진 채 입력을 기다리는 동작이 왜 네트워크 전체 진행을 방해하는지 보여 준다.",
+      "value_basis": "발표 소개 Gliederung과 20:00·25:00 영상",
+      "limits": "시작 과정까지 CPU가 없다는 의미가 아니다. 일반 IP 라우터와의 성능 비교 자료는 아니다.",
+      "verification": "40C3 발표 소개와 아래 시각의 공식 영상 화면을 확인했다. 전체 녹취 검증은 하지 않았다.",
+      "diagram": [
+        "입력 패킷 버퍼",
+        "전송권 중재",
+        "공유 데이터 버스",
+        "목적 출력 선택"
+      ],
+      "seminar": true,
+      "visual": [
+        {
+          "asset": "assets/talks/2027-01-02/35-1200.webp",
+          "caption": "Emil Altmann · 20:00 · PIO0의 네 입력 상태 머신과 PIO1의 출력 연결 · 40C3, CC BY 4.0 · 원본 영상 정지 화면 축소·WebP 변환",
+          "source": "https://media.ccc.de/v/40c3-2970-routing-ohne-cpu-pio-am-limit",
+          "width": 960,
+          "height": 768
+        },
+        {
+          "asset": "assets/talks/2027-01-02/35-1500.webp",
+          "caption": "Emil Altmann · 25:00 · SM2가 차례를 넘기지 않는 토큰 고리 · 40C3, CC BY 4.0 · 원본 영상 정지 화면 축소·WebP 변환",
+          "source": "https://media.ccc.de/v/40c3-2970-routing-ohne-cpu-pio-am-limit",
+          "width": 960,
+          "height": 768
+        }
+      ],
+      "reviewed_against_primary": true
+    },
+    "광섬유로 두 시계가 같은 속도로 가는지 비교하는 법": {
+      "kr": "광섬유로 두 시계가 같은 속도로 가는지 비교하는 법",
+      "en": "About Time: A deep dive into clock comparisons using telecommunication fibers",
+      "lead": "현재 몇 시인지 맞추는 일과 서로 떨어진 시계가 같은 길이의 1초를 만드는지 비교하는 일은 다르다.",
+      "bg": "원격 시계의 주파수를 비교하려면 전달 경로의 흔들림과 시계 자체의 차이를 구분해야 한다.",
+      "tech": [
+        "발표는 레이저와 위상을 안정화한 광섬유 링크를 이용해 주파수 기준을 전달하는 원리를 다룬다.",
+        "앨런 편차는 연속한 시간 구간의 평균 주파수가 얼마나 달라지는지를 구간 길이에 따라 나타내는 안정도 지표다."
+      ],
+      "evidence": "TU Wien의 측정 환경을 소개하고, 20분 화면에서 시간에 따른 산포와 평균 구간별 안정도를 나란히 보여 준다.",
+      "value": "주파수 비교 결과를 읽을 때 수치만이 아니라 얼마 동안 평균한 값인지 함께 봐야 한다.",
+      "value_basis": "발표자 소개의 phase-stabilized fiber links·Allan deviations와 20:00 그래프",
+      "limits": "화면의 점들을 다시 계측하지 않았다. 시각의 절대 오차나 일반 네트워크 동기화 정확도를 뜻하지 않는다.",
+      "verification": "40C3 발표 소개와 아래 시각의 공식 영상 화면을 확인했다. 전체 녹취 검증은 하지 않았다.",
+      "hn": {
+        "title": "A deep dive into clock comparisons using telecommunication fibers [video]",
+        "source": "https://news.ycombinator.com/item?id=51148814",
+        "points": "10점 · 댓글 0개 · 1/2 08:40~08:41 KST 관측",
+        "items": [
+          [
+            "집계",
+            "관측 당시 댓글이 없었다."
+          ]
+        ]
+      },
+      "diagram": [
+        "기준 시계",
+        "레이저 신호",
+        "위상 안정화 링크",
+        "원격 비교·시간 구간별 분석"
+      ],
+      "seminar": true,
+      "visual": [
+        {
+          "asset": "assets/talks/2027-01-02/181-1200.webp",
+          "caption": "Felix Schneider · 20:00 · 측정값 산포와 평균 시간에 따른 안정도 그래프 · 40C3, CC BY 4.0 · 원본 영상 정지 화면 축소·WebP 변환",
+          "source": "https://media.ccc.de/v/40c3-2894-about-time-a-deep-dive-into-clock-comparisons-using-telecommunication-fibers",
+          "width": 960,
+          "height": 768
+        }
+      ],
+      "reviewed_against_primary": true
+    },
+    "ChatGPT Work와 Projects: 메시지 전송 오류가 발생했던 구간": {
+      "kr": "ChatGPT Work와 Projects: 메시지 전송 오류가 발생했던 구간",
+      "en": "Elevated errors with ChatGPT Work and Projects",
+      "lead": "OpenAI는 12월 31일 11:51~12:09 PST에 일부 사용자가 메시지를 전송할 때 오류를 겪었다고 밝혔다.",
+      "bg": "한국 시간 1월 1일 04:51~05:09에 해당한다. 공식 기록의 생성 시각은 같은 날 09:27로 실제 영향 시각보다 뒤다.",
+      "tech": [
+        "ChatGPT Work는 iOS·안드로이드·웹의 일부 사용자에게서 오류가 발생했다.",
+        "Projects에서는 유료 플랜 사용자의 전송 오류가 증가했다."
+      ],
+      "evidence": "공식 상태 기록은 영향을 받은 서비스가 모두 복구됐다고 밝혔다.",
+      "value": "오류 기록을 비교할 때 공지가 생성된 시각이 아니라 실제 전송 실패 구간을 대조해야 한다.",
+      "value_basis": "공식 상태 페이지 및 API의 created_at·resolved_at·incident_updates",
+      "limits": "원인과 실패 비율은 공개되지 않았다. 전체 API 장애로 확대할 근거가 없다.",
+      "verification": "공개 원문에서 위 근거와 적용 범위를 대조했다. 독립 실측이나 내부 기록 검증은 하지 않았다.",
+      "reviewed_against_primary": true
+    }
+  }
+}
